@@ -13,3 +13,6 @@ rsconnect/
 Thumbs.db
 desktop.ini
 ~$*
+
+# Salida por defecto de los gráficos al ejecutar con Rscript
+Rplots.pdf

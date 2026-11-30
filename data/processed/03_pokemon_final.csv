@@ -1,0 +1,801 @@
+pokedex_id,name,base_name,form,form_category,is_main_form,type_1,type_2,dual_type,generation,legendary,hp,attack,defense,sp_atk,sp_def,speed,total,offense,bulk,attacker_style,power_tier,n_outlier_stats,has_outlier
+1,Bulbasaur,Bulbasaur,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,45,49,49,65,65,45,318,114,159,Special,Low,0,FALSE
+2,Ivysaur,Ivysaur,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,60,62,63,80,80,60,405,142,203,Special,Medium,0,FALSE
+3,Venusaur,Venusaur,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,80,82,83,100,100,80,525,182,263,Special,High,0,FALSE
+3,VenusaurMega Venusaur,Venusaur,Mega Venusaur,Mega,FALSE,Grass,Poison,TRUE,1,FALSE,80,100,123,122,120,80,625,222,323,Special,Elite,0,FALSE
+4,Charmander,Charmander,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,39,52,43,60,50,65,309,112,132,Special,Low,0,FALSE
+5,Charmeleon,Charmeleon,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,58,64,58,80,65,80,405,144,181,Special,Medium,0,FALSE
+6,Charizard,Charizard,NA,Base,TRUE,Fire,Flying,TRUE,1,FALSE,78,84,78,109,85,100,534,193,241,Special,High,0,FALSE
+6,CharizardMega Charizard X,Charizard,Mega Charizard X,Mega,FALSE,Fire,Dragon,TRUE,1,FALSE,78,130,111,130,85,100,634,260,274,Balanced,Elite,0,FALSE
+6,CharizardMega Charizard Y,Charizard,Mega Charizard Y,Mega,FALSE,Fire,Flying,TRUE,1,FALSE,78,104,78,159,115,100,634,263,271,Special,Elite,0,FALSE
+7,Squirtle,Squirtle,NA,Base,TRUE,Water,None,FALSE,1,FALSE,44,48,65,50,64,43,314,98,173,Special,Low,0,FALSE
+8,Wartortle,Wartortle,NA,Base,TRUE,Water,None,FALSE,1,FALSE,59,63,80,65,80,58,405,128,219,Special,Medium,0,FALSE
+9,Blastoise,Blastoise,NA,Base,TRUE,Water,None,FALSE,1,FALSE,79,83,100,85,105,78,530,168,284,Special,High,0,FALSE
+9,BlastoiseMega Blastoise,Blastoise,Mega Blastoise,Mega,FALSE,Water,None,FALSE,1,FALSE,79,103,120,135,115,78,630,238,314,Special,Elite,0,FALSE
+10,Caterpie,Caterpie,NA,Base,TRUE,Bug,None,FALSE,1,FALSE,45,30,35,20,20,45,195,50,100,Physical,Very low,0,FALSE
+11,Metapod,Metapod,NA,Base,TRUE,Bug,None,FALSE,1,FALSE,50,20,55,25,25,30,205,45,130,Special,Very low,0,FALSE
+12,Butterfree,Butterfree,NA,Base,TRUE,Bug,Flying,TRUE,1,FALSE,60,45,50,90,80,70,395,135,190,Special,Low,0,FALSE
+13,Weedle,Weedle,NA,Base,TRUE,Bug,Poison,TRUE,1,FALSE,40,35,30,20,20,50,195,55,90,Physical,Very low,0,FALSE
+14,Kakuna,Kakuna,NA,Base,TRUE,Bug,Poison,TRUE,1,FALSE,45,25,50,25,25,35,205,50,120,Balanced,Very low,0,FALSE
+15,Beedrill,Beedrill,NA,Base,TRUE,Bug,Poison,TRUE,1,FALSE,65,90,40,45,80,75,395,135,185,Physical,Low,0,FALSE
+15,BeedrillMega Beedrill,Beedrill,Mega Beedrill,Mega,FALSE,Bug,Poison,TRUE,1,FALSE,65,150,40,15,80,145,495,165,185,Physical,Medium,0,FALSE
+16,Pidgey,Pidgey,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,40,45,40,35,35,56,251,80,115,Physical,Very low,0,FALSE
+17,Pidgeotto,Pidgeotto,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,63,60,55,50,50,71,349,110,168,Physical,Low,0,FALSE
+18,Pidgeot,Pidgeot,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,83,80,75,70,70,101,479,150,228,Physical,Medium,0,FALSE
+18,PidgeotMega Pidgeot,Pidgeot,Mega Pidgeot,Mega,FALSE,Normal,Flying,TRUE,1,FALSE,83,80,80,135,80,121,579,215,243,Special,High,0,FALSE
+19,Rattata,Rattata,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,30,56,35,25,35,72,253,81,100,Physical,Very low,0,FALSE
+20,Raticate,Raticate,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,55,81,60,50,70,97,413,131,185,Physical,Medium,0,FALSE
+21,Spearow,Spearow,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,40,60,30,31,31,70,262,91,101,Physical,Very low,0,FALSE
+22,Fearow,Fearow,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,65,90,65,61,61,100,442,151,191,Physical,Medium,0,FALSE
+23,Ekans,Ekans,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,35,60,44,40,54,55,288,100,133,Physical,Very low,0,FALSE
+24,Arbok,Arbok,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,60,85,69,65,79,80,438,150,208,Physical,Medium,0,FALSE
+25,Pikachu,Pikachu,NA,Base,TRUE,Electric,None,FALSE,1,FALSE,35,55,40,50,50,90,320,105,125,Physical,Low,0,FALSE
+26,Raichu,Raichu,NA,Base,TRUE,Electric,None,FALSE,1,FALSE,60,90,55,90,80,110,485,180,195,Balanced,Medium,0,FALSE
+27,Sandshrew,Sandshrew,NA,Base,TRUE,Ground,None,FALSE,1,FALSE,50,75,85,20,30,40,300,95,165,Physical,Low,0,FALSE
+28,Sandslash,Sandslash,NA,Base,TRUE,Ground,None,FALSE,1,FALSE,75,100,110,45,55,65,450,145,240,Physical,Medium,0,FALSE
+29,Nidoran♀,Nidoran♀,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,55,47,52,40,40,41,275,87,147,Physical,Very low,0,FALSE
+30,Nidorina,Nidorina,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,70,62,67,55,55,56,365,117,192,Physical,Low,0,FALSE
+31,Nidoqueen,Nidoqueen,NA,Base,TRUE,Poison,Ground,TRUE,1,FALSE,90,92,87,75,85,76,505,167,262,Physical,High,0,FALSE
+32,Nidoran♂,Nidoran♂,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,46,57,40,40,40,50,273,97,126,Physical,Very low,0,FALSE
+33,Nidorino,Nidorino,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,61,72,57,55,55,65,365,127,173,Physical,Low,0,FALSE
+34,Nidoking,Nidoking,NA,Base,TRUE,Poison,Ground,TRUE,1,FALSE,81,102,77,85,75,85,505,187,233,Physical,High,0,FALSE
+35,Clefairy,Clefairy,NA,Base,TRUE,Fairy,None,FALSE,1,FALSE,70,45,48,60,65,35,323,105,183,Special,Low,0,FALSE
+36,Clefable,Clefable,NA,Base,TRUE,Fairy,None,FALSE,1,FALSE,95,70,73,95,90,60,483,165,258,Special,Medium,0,FALSE
+37,Vulpix,Vulpix,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,38,41,40,50,65,65,299,91,143,Special,Very low,0,FALSE
+38,Ninetales,Ninetales,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,73,76,75,81,100,100,505,157,248,Special,High,0,FALSE
+39,Jigglypuff,Jigglypuff,NA,Base,TRUE,Normal,Fairy,TRUE,1,FALSE,115,45,20,45,25,20,270,90,160,Balanced,Very low,0,FALSE
+40,Wigglytuff,Wigglytuff,NA,Base,TRUE,Normal,Fairy,TRUE,1,FALSE,140,70,45,85,50,45,435,155,235,Special,Medium,1,TRUE
+41,Zubat,Zubat,NA,Base,TRUE,Poison,Flying,TRUE,1,FALSE,40,45,35,30,40,55,245,75,115,Physical,Very low,0,FALSE
+42,Golbat,Golbat,NA,Base,TRUE,Poison,Flying,TRUE,1,FALSE,75,80,70,65,75,90,455,145,220,Physical,Medium,0,FALSE
+43,Oddish,Oddish,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,45,50,55,75,65,30,320,125,165,Special,Low,0,FALSE
+44,Gloom,Gloom,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,60,65,70,85,75,40,395,150,205,Special,Low,0,FALSE
+45,Vileplume,Vileplume,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,75,80,85,110,90,50,490,190,250,Special,Medium,0,FALSE
+46,Paras,Paras,NA,Base,TRUE,Bug,Grass,TRUE,1,FALSE,35,70,55,45,55,25,285,115,145,Physical,Very low,0,FALSE
+47,Parasect,Parasect,NA,Base,TRUE,Bug,Grass,TRUE,1,FALSE,60,95,80,60,80,30,405,155,220,Physical,Medium,0,FALSE
+48,Venonat,Venonat,NA,Base,TRUE,Bug,Poison,TRUE,1,FALSE,60,55,50,40,55,45,305,95,165,Physical,Low,0,FALSE
+49,Venomoth,Venomoth,NA,Base,TRUE,Bug,Poison,TRUE,1,FALSE,70,65,60,90,75,90,450,155,205,Special,Medium,0,FALSE
+50,Diglett,Diglett,NA,Base,TRUE,Ground,None,FALSE,1,FALSE,10,55,25,35,45,95,265,90,80,Physical,Very low,0,FALSE
+51,Dugtrio,Dugtrio,NA,Base,TRUE,Ground,None,FALSE,1,FALSE,35,80,50,50,70,120,405,130,155,Physical,Medium,0,FALSE
+52,Meowth,Meowth,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,40,45,35,40,40,90,290,85,115,Physical,Very low,0,FALSE
+53,Persian,Persian,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,65,70,60,65,65,115,440,135,190,Physical,Medium,0,FALSE
+54,Psyduck,Psyduck,NA,Base,TRUE,Water,None,FALSE,1,FALSE,50,52,48,65,50,55,320,117,148,Special,Low,0,FALSE
+55,Golduck,Golduck,NA,Base,TRUE,Water,None,FALSE,1,FALSE,80,82,78,95,80,85,500,177,238,Special,High,0,FALSE
+56,Mankey,Mankey,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,40,80,35,35,45,70,305,115,120,Physical,Low,0,FALSE
+57,Primeape,Primeape,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,65,105,60,60,70,95,455,165,195,Physical,Medium,0,FALSE
+58,Growlithe,Growlithe,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,55,70,45,70,50,60,350,140,150,Balanced,Low,0,FALSE
+59,Arcanine,Arcanine,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,90,110,80,100,80,95,555,210,250,Physical,High,0,FALSE
+60,Poliwag,Poliwag,NA,Base,TRUE,Water,None,FALSE,1,FALSE,40,50,40,40,40,90,300,90,120,Physical,Low,0,FALSE
+61,Poliwhirl,Poliwhirl,NA,Base,TRUE,Water,None,FALSE,1,FALSE,65,65,65,50,50,90,385,115,180,Physical,Low,0,FALSE
+62,Poliwrath,Poliwrath,NA,Base,TRUE,Water,Fighting,TRUE,1,FALSE,90,95,95,70,90,70,510,165,275,Physical,High,0,FALSE
+63,Abra,Abra,NA,Base,TRUE,Psychic,None,FALSE,1,FALSE,25,20,15,105,55,90,310,125,95,Special,Low,0,FALSE
+64,Kadabra,Kadabra,NA,Base,TRUE,Psychic,None,FALSE,1,FALSE,40,35,30,120,70,105,400,155,140,Special,Medium,0,FALSE
+65,Alakazam,Alakazam,NA,Base,TRUE,Psychic,None,FALSE,1,FALSE,55,50,45,135,95,120,500,185,195,Special,High,0,FALSE
+65,AlakazamMega Alakazam,Alakazam,Mega Alakazam,Mega,FALSE,Psychic,None,FALSE,1,FALSE,55,50,65,175,95,150,590,225,215,Special,High,1,TRUE
+66,Machop,Machop,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,70,80,50,35,35,35,305,115,155,Physical,Low,0,FALSE
+67,Machoke,Machoke,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,80,100,70,50,60,45,405,150,210,Physical,Medium,0,FALSE
+68,Machamp,Machamp,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,90,130,80,65,85,55,505,195,255,Physical,High,0,FALSE
+69,Bellsprout,Bellsprout,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,50,75,35,70,30,40,300,145,115,Physical,Low,0,FALSE
+70,Weepinbell,Weepinbell,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,65,90,50,85,45,55,390,175,160,Physical,Low,0,FALSE
+71,Victreebel,Victreebel,NA,Base,TRUE,Grass,Poison,TRUE,1,FALSE,80,105,65,100,70,70,490,205,215,Physical,Medium,0,FALSE
+72,Tentacool,Tentacool,NA,Base,TRUE,Water,Poison,TRUE,1,FALSE,40,40,35,50,100,70,335,90,175,Special,Low,0,FALSE
+73,Tentacruel,Tentacruel,NA,Base,TRUE,Water,Poison,TRUE,1,FALSE,80,70,65,80,120,100,515,150,265,Special,High,0,FALSE
+74,Geodude,Geodude,NA,Base,TRUE,Rock,Ground,TRUE,1,FALSE,40,80,100,30,30,20,300,110,170,Physical,Low,0,FALSE
+75,Graveler,Graveler,NA,Base,TRUE,Rock,Ground,TRUE,1,FALSE,55,95,115,45,45,35,390,140,215,Physical,Low,0,FALSE
+76,Golem,Golem,NA,Base,TRUE,Rock,Ground,TRUE,1,FALSE,80,120,130,55,65,45,495,175,275,Physical,Medium,0,FALSE
+77,Ponyta,Ponyta,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,50,85,55,65,65,90,410,150,170,Physical,Medium,0,FALSE
+78,Rapidash,Rapidash,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,65,100,70,80,80,105,500,180,215,Physical,High,0,FALSE
+79,Slowpoke,Slowpoke,NA,Base,TRUE,Water,Psychic,TRUE,1,FALSE,90,65,65,40,40,15,315,105,195,Physical,Low,0,FALSE
+80,Slowbro,Slowbro,NA,Base,TRUE,Water,Psychic,TRUE,1,FALSE,95,75,110,100,80,30,490,175,285,Special,Medium,0,FALSE
+80,SlowbroMega Slowbro,Slowbro,Mega Slowbro,Mega,FALSE,Water,Psychic,TRUE,1,FALSE,95,75,180,130,80,30,590,205,355,Special,High,1,TRUE
+81,Magnemite,Magnemite,NA,Base,TRUE,Electric,Steel,TRUE,1,FALSE,25,35,70,95,55,45,325,130,150,Special,Low,0,FALSE
+82,Magneton,Magneton,NA,Base,TRUE,Electric,Steel,TRUE,1,FALSE,50,60,95,120,70,70,465,180,215,Special,Medium,0,FALSE
+83,Farfetch'd,Farfetch'd,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,52,65,55,58,62,60,352,123,169,Physical,Low,0,FALSE
+84,Doduo,Doduo,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,35,85,45,35,35,75,310,120,115,Physical,Low,0,FALSE
+85,Dodrio,Dodrio,NA,Base,TRUE,Normal,Flying,TRUE,1,FALSE,60,110,70,60,60,100,460,170,190,Physical,Medium,0,FALSE
+86,Seel,Seel,NA,Base,TRUE,Water,None,FALSE,1,FALSE,65,45,55,45,70,45,325,90,190,Balanced,Low,0,FALSE
+87,Dewgong,Dewgong,NA,Base,TRUE,Water,Ice,TRUE,1,FALSE,90,70,80,70,95,70,475,140,265,Balanced,Medium,0,FALSE
+88,Grimer,Grimer,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,80,80,50,40,50,25,325,120,180,Physical,Low,0,FALSE
+89,Muk,Muk,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,105,105,75,65,100,50,500,170,280,Physical,High,0,FALSE
+90,Shellder,Shellder,NA,Base,TRUE,Water,None,FALSE,1,FALSE,30,65,100,45,25,40,305,110,155,Physical,Low,0,FALSE
+91,Cloyster,Cloyster,NA,Base,TRUE,Water,Ice,TRUE,1,FALSE,50,95,180,85,45,70,525,180,275,Physical,High,1,TRUE
+92,Gastly,Gastly,NA,Base,TRUE,Ghost,Poison,TRUE,1,FALSE,30,35,30,100,35,80,310,135,95,Special,Low,0,FALSE
+93,Haunter,Haunter,NA,Base,TRUE,Ghost,Poison,TRUE,1,FALSE,45,50,45,115,55,95,405,165,145,Special,Medium,0,FALSE
+94,Gengar,Gengar,NA,Base,TRUE,Ghost,Poison,TRUE,1,FALSE,60,65,60,130,75,110,500,195,195,Special,High,0,FALSE
+94,GengarMega Gengar,Gengar,Mega Gengar,Mega,FALSE,Ghost,Poison,TRUE,1,FALSE,60,65,80,170,95,130,600,235,235,Special,Elite,1,TRUE
+95,Onix,Onix,NA,Base,TRUE,Rock,Ground,TRUE,1,FALSE,35,45,160,30,45,70,385,75,240,Physical,Low,1,TRUE
+96,Drowzee,Drowzee,NA,Base,TRUE,Psychic,None,FALSE,1,FALSE,60,48,45,43,90,42,328,91,195,Physical,Low,0,FALSE
+97,Hypno,Hypno,NA,Base,TRUE,Psychic,None,FALSE,1,FALSE,85,73,70,73,115,67,483,146,270,Balanced,Medium,0,FALSE
+98,Krabby,Krabby,NA,Base,TRUE,Water,None,FALSE,1,FALSE,30,105,90,25,25,50,325,130,145,Physical,Low,0,FALSE
+99,Kingler,Kingler,NA,Base,TRUE,Water,None,FALSE,1,FALSE,55,130,115,50,50,75,475,180,220,Physical,Medium,0,FALSE
+100,Voltorb,Voltorb,NA,Base,TRUE,Electric,None,FALSE,1,FALSE,40,30,50,55,55,100,330,85,145,Special,Low,0,FALSE
+101,Electrode,Electrode,NA,Base,TRUE,Electric,None,FALSE,1,FALSE,60,50,70,80,80,140,480,130,210,Special,Medium,0,FALSE
+102,Exeggcute,Exeggcute,NA,Base,TRUE,Grass,Psychic,TRUE,1,FALSE,60,40,80,60,45,40,325,100,185,Special,Low,0,FALSE
+103,Exeggutor,Exeggutor,NA,Base,TRUE,Grass,Psychic,TRUE,1,FALSE,95,95,85,125,65,55,520,220,245,Special,High,0,FALSE
+104,Cubone,Cubone,NA,Base,TRUE,Ground,None,FALSE,1,FALSE,50,50,95,40,50,35,320,90,195,Physical,Low,0,FALSE
+105,Marowak,Marowak,NA,Base,TRUE,Ground,None,FALSE,1,FALSE,60,80,110,50,80,45,425,130,250,Physical,Medium,0,FALSE
+106,Hitmonlee,Hitmonlee,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,50,120,53,35,110,87,455,155,213,Physical,Medium,0,FALSE
+107,Hitmonchan,Hitmonchan,NA,Base,TRUE,Fighting,None,FALSE,1,FALSE,50,105,79,35,110,76,455,140,239,Physical,Medium,0,FALSE
+108,Lickitung,Lickitung,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,90,55,75,60,75,30,385,115,240,Special,Low,0,FALSE
+109,Koffing,Koffing,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,40,65,95,60,45,35,340,125,180,Physical,Low,0,FALSE
+110,Weezing,Weezing,NA,Base,TRUE,Poison,None,FALSE,1,FALSE,65,90,120,85,70,60,490,175,255,Physical,Medium,0,FALSE
+111,Rhyhorn,Rhyhorn,NA,Base,TRUE,Ground,Rock,TRUE,1,FALSE,80,85,95,30,30,25,345,115,205,Physical,Low,0,FALSE
+112,Rhydon,Rhydon,NA,Base,TRUE,Ground,Rock,TRUE,1,FALSE,105,130,120,45,45,40,485,175,270,Physical,Medium,0,FALSE
+113,Chansey,Chansey,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,250,5,5,35,105,50,450,40,360,Special,Medium,1,TRUE
+114,Tangela,Tangela,NA,Base,TRUE,Grass,None,FALSE,1,FALSE,65,55,115,100,40,60,435,155,220,Special,Medium,0,FALSE
+115,Kangaskhan,Kangaskhan,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,105,95,80,40,80,90,490,135,265,Physical,Medium,0,FALSE
+115,KangaskhanMega Kangaskhan,Kangaskhan,Mega Kangaskhan,Mega,FALSE,Normal,None,FALSE,1,FALSE,105,125,100,60,100,100,590,185,305,Physical,High,0,FALSE
+116,Horsea,Horsea,NA,Base,TRUE,Water,None,FALSE,1,FALSE,30,40,70,70,25,60,295,110,125,Special,Very low,0,FALSE
+117,Seadra,Seadra,NA,Base,TRUE,Water,None,FALSE,1,FALSE,55,65,95,95,45,85,440,160,195,Special,Medium,0,FALSE
+118,Goldeen,Goldeen,NA,Base,TRUE,Water,None,FALSE,1,FALSE,45,67,60,35,50,63,320,102,155,Physical,Low,0,FALSE
+119,Seaking,Seaking,NA,Base,TRUE,Water,None,FALSE,1,FALSE,80,92,65,65,80,68,450,157,225,Physical,Medium,0,FALSE
+120,Staryu,Staryu,NA,Base,TRUE,Water,None,FALSE,1,FALSE,30,45,55,70,55,85,340,115,140,Special,Low,0,FALSE
+121,Starmie,Starmie,NA,Base,TRUE,Water,Psychic,TRUE,1,FALSE,60,75,85,100,85,115,520,175,230,Special,High,0,FALSE
+122,Mr. Mime,Mr. Mime,NA,Base,TRUE,Psychic,Fairy,TRUE,1,FALSE,40,45,65,100,120,90,460,145,225,Special,Medium,0,FALSE
+123,Scyther,Scyther,NA,Base,TRUE,Bug,Flying,TRUE,1,FALSE,70,110,80,55,80,105,500,165,230,Physical,High,0,FALSE
+124,Jynx,Jynx,NA,Base,TRUE,Ice,Psychic,TRUE,1,FALSE,65,50,35,115,95,95,455,165,195,Special,Medium,0,FALSE
+125,Electabuzz,Electabuzz,NA,Base,TRUE,Electric,None,FALSE,1,FALSE,65,83,57,95,85,105,490,178,207,Special,Medium,0,FALSE
+126,Magmar,Magmar,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,65,95,57,100,85,93,495,195,207,Special,Medium,0,FALSE
+127,Pinsir,Pinsir,NA,Base,TRUE,Bug,None,FALSE,1,FALSE,65,125,100,55,70,85,500,180,235,Physical,High,0,FALSE
+127,PinsirMega Pinsir,Pinsir,Mega Pinsir,Mega,FALSE,Bug,Flying,TRUE,1,FALSE,65,155,120,65,90,105,600,220,275,Physical,Elite,0,FALSE
+128,Tauros,Tauros,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,75,100,95,40,70,110,490,140,240,Physical,Medium,0,FALSE
+129,Magikarp,Magikarp,NA,Base,TRUE,Water,None,FALSE,1,FALSE,20,10,55,15,20,80,200,25,95,Special,Very low,0,FALSE
+130,Gyarados,Gyarados,NA,Base,TRUE,Water,Flying,TRUE,1,FALSE,95,125,79,60,100,81,540,185,274,Physical,High,0,FALSE
+130,GyaradosMega Gyarados,Gyarados,Mega Gyarados,Mega,FALSE,Water,Dark,TRUE,1,FALSE,95,155,109,70,130,81,640,225,334,Physical,Elite,0,FALSE
+131,Lapras,Lapras,NA,Base,TRUE,Water,Ice,TRUE,1,FALSE,130,85,80,85,95,60,535,170,305,Balanced,High,1,TRUE
+132,Ditto,Ditto,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,48,48,48,48,48,48,288,96,144,Balanced,Very low,0,FALSE
+133,Eevee,Eevee,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,55,55,50,45,65,55,325,100,170,Physical,Low,0,FALSE
+134,Vaporeon,Vaporeon,NA,Base,TRUE,Water,None,FALSE,1,FALSE,130,65,60,110,95,65,525,175,285,Special,High,1,TRUE
+135,Jolteon,Jolteon,NA,Base,TRUE,Electric,None,FALSE,1,FALSE,65,65,60,110,95,130,525,175,220,Special,High,0,FALSE
+136,Flareon,Flareon,NA,Base,TRUE,Fire,None,FALSE,1,FALSE,65,130,60,95,110,65,525,225,235,Physical,High,0,FALSE
+137,Porygon,Porygon,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,65,60,70,85,75,40,395,145,210,Special,Low,0,FALSE
+138,Omanyte,Omanyte,NA,Base,TRUE,Rock,Water,TRUE,1,FALSE,35,40,100,90,55,35,355,130,190,Special,Low,0,FALSE
+139,Omastar,Omastar,NA,Base,TRUE,Rock,Water,TRUE,1,FALSE,70,60,125,115,70,55,495,175,265,Special,Medium,0,FALSE
+140,Kabuto,Kabuto,NA,Base,TRUE,Rock,Water,TRUE,1,FALSE,30,80,90,55,45,55,355,135,165,Physical,Low,0,FALSE
+141,Kabutops,Kabutops,NA,Base,TRUE,Rock,Water,TRUE,1,FALSE,60,115,105,65,70,80,495,180,235,Physical,Medium,0,FALSE
+142,Aerodactyl,Aerodactyl,NA,Base,TRUE,Rock,Flying,TRUE,1,FALSE,80,105,65,60,75,130,515,165,220,Physical,High,0,FALSE
+142,AerodactylMega Aerodactyl,Aerodactyl,Mega Aerodactyl,Mega,FALSE,Rock,Flying,TRUE,1,FALSE,80,135,85,70,95,150,615,205,260,Physical,Elite,0,FALSE
+143,Snorlax,Snorlax,NA,Base,TRUE,Normal,None,FALSE,1,FALSE,160,110,65,65,110,30,540,175,335,Physical,High,1,TRUE
+144,Articuno,Articuno,NA,Base,TRUE,Ice,Flying,TRUE,1,TRUE,90,85,100,95,125,85,580,180,315,Special,High,0,FALSE
+145,Zapdos,Zapdos,NA,Base,TRUE,Electric,Flying,TRUE,1,TRUE,90,90,85,125,90,100,580,215,265,Special,High,0,FALSE
+146,Moltres,Moltres,NA,Base,TRUE,Fire,Flying,TRUE,1,TRUE,90,100,90,125,85,90,580,225,265,Special,High,0,FALSE
+147,Dratini,Dratini,NA,Base,TRUE,Dragon,None,FALSE,1,FALSE,41,64,45,50,50,50,300,114,136,Physical,Low,0,FALSE
+148,Dragonair,Dragonair,NA,Base,TRUE,Dragon,None,FALSE,1,FALSE,61,84,65,70,70,70,420,154,196,Physical,Medium,0,FALSE
+149,Dragonite,Dragonite,NA,Base,TRUE,Dragon,Flying,TRUE,1,FALSE,91,134,95,100,100,80,600,234,286,Physical,Elite,0,FALSE
+150,Mewtwo,Mewtwo,NA,Base,TRUE,Psychic,None,FALSE,1,TRUE,106,110,90,154,90,130,680,264,286,Special,Elite,0,FALSE
+150,MewtwoMega Mewtwo X,Mewtwo,Mega Mewtwo X,Mega,FALSE,Psychic,Fighting,TRUE,1,TRUE,106,190,100,154,100,130,780,344,306,Physical,Elite,1,TRUE
+150,MewtwoMega Mewtwo Y,Mewtwo,Mega Mewtwo Y,Mega,FALSE,Psychic,None,FALSE,1,TRUE,106,150,70,194,120,140,780,344,296,Special,Elite,1,TRUE
+151,Mew,Mew,NA,Base,TRUE,Psychic,None,FALSE,1,FALSE,100,100,100,100,100,100,600,200,300,Balanced,Elite,0,FALSE
+152,Chikorita,Chikorita,NA,Base,TRUE,Grass,None,FALSE,2,FALSE,45,49,65,49,65,45,318,98,175,Balanced,Low,0,FALSE
+153,Bayleef,Bayleef,NA,Base,TRUE,Grass,None,FALSE,2,FALSE,60,62,80,63,80,60,405,125,220,Special,Medium,0,FALSE
+154,Meganium,Meganium,NA,Base,TRUE,Grass,None,FALSE,2,FALSE,80,82,100,83,100,80,525,165,280,Special,High,0,FALSE
+155,Cyndaquil,Cyndaquil,NA,Base,TRUE,Fire,None,FALSE,2,FALSE,39,52,43,60,50,65,309,112,132,Special,Low,0,FALSE
+156,Quilava,Quilava,NA,Base,TRUE,Fire,None,FALSE,2,FALSE,58,64,58,80,65,80,405,144,181,Special,Medium,0,FALSE
+157,Typhlosion,Typhlosion,NA,Base,TRUE,Fire,None,FALSE,2,FALSE,78,84,78,109,85,100,534,193,241,Special,High,0,FALSE
+158,Totodile,Totodile,NA,Base,TRUE,Water,None,FALSE,2,FALSE,50,65,64,44,48,43,314,109,162,Physical,Low,0,FALSE
+159,Croconaw,Croconaw,NA,Base,TRUE,Water,None,FALSE,2,FALSE,65,80,80,59,63,58,405,139,208,Physical,Medium,0,FALSE
+160,Feraligatr,Feraligatr,NA,Base,TRUE,Water,None,FALSE,2,FALSE,85,105,100,79,83,78,530,184,268,Physical,High,0,FALSE
+161,Sentret,Sentret,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,35,46,34,35,45,20,215,81,114,Physical,Very low,0,FALSE
+162,Furret,Furret,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,85,76,64,45,55,90,415,121,204,Physical,Medium,0,FALSE
+163,Hoothoot,Hoothoot,NA,Base,TRUE,Normal,Flying,TRUE,2,FALSE,60,30,30,36,56,50,262,66,146,Special,Very low,0,FALSE
+164,Noctowl,Noctowl,NA,Base,TRUE,Normal,Flying,TRUE,2,FALSE,100,50,50,76,96,70,442,126,246,Special,Medium,0,FALSE
+165,Ledyba,Ledyba,NA,Base,TRUE,Bug,Flying,TRUE,2,FALSE,40,20,30,40,80,55,265,60,150,Special,Very low,0,FALSE
+166,Ledian,Ledian,NA,Base,TRUE,Bug,Flying,TRUE,2,FALSE,55,35,50,55,110,85,390,90,215,Special,Low,0,FALSE
+167,Spinarak,Spinarak,NA,Base,TRUE,Bug,Poison,TRUE,2,FALSE,40,60,40,40,40,30,250,100,120,Physical,Very low,0,FALSE
+168,Ariados,Ariados,NA,Base,TRUE,Bug,Poison,TRUE,2,FALSE,70,90,70,60,60,40,390,150,200,Physical,Low,0,FALSE
+169,Crobat,Crobat,NA,Base,TRUE,Poison,Flying,TRUE,2,FALSE,85,90,80,70,80,130,535,160,245,Physical,High,0,FALSE
+170,Chinchou,Chinchou,NA,Base,TRUE,Water,Electric,TRUE,2,FALSE,75,38,38,56,56,67,330,94,169,Special,Low,0,FALSE
+171,Lanturn,Lanturn,NA,Base,TRUE,Water,Electric,TRUE,2,FALSE,125,58,58,76,76,67,460,134,259,Special,Medium,0,FALSE
+172,Pichu,Pichu,NA,Base,TRUE,Electric,None,FALSE,2,FALSE,20,40,15,35,35,60,205,75,70,Physical,Very low,0,FALSE
+173,Cleffa,Cleffa,NA,Base,TRUE,Fairy,None,FALSE,2,FALSE,50,25,28,45,55,15,218,70,133,Special,Very low,0,FALSE
+174,Igglybuff,Igglybuff,NA,Base,TRUE,Normal,Fairy,TRUE,2,FALSE,90,30,15,40,20,15,210,70,125,Special,Very low,0,FALSE
+175,Togepi,Togepi,NA,Base,TRUE,Fairy,None,FALSE,2,FALSE,35,20,65,40,65,20,245,60,165,Special,Very low,0,FALSE
+176,Togetic,Togetic,NA,Base,TRUE,Fairy,Flying,TRUE,2,FALSE,55,40,85,80,105,40,405,120,245,Special,Medium,0,FALSE
+177,Natu,Natu,NA,Base,TRUE,Psychic,Flying,TRUE,2,FALSE,40,50,45,70,45,70,320,120,130,Special,Low,0,FALSE
+178,Xatu,Xatu,NA,Base,TRUE,Psychic,Flying,TRUE,2,FALSE,65,75,70,95,70,95,470,170,205,Special,Medium,0,FALSE
+179,Mareep,Mareep,NA,Base,TRUE,Electric,None,FALSE,2,FALSE,55,40,40,65,45,35,280,105,140,Special,Very low,0,FALSE
+180,Flaaffy,Flaaffy,NA,Base,TRUE,Electric,None,FALSE,2,FALSE,70,55,55,80,60,45,365,135,185,Special,Low,0,FALSE
+181,Ampharos,Ampharos,NA,Base,TRUE,Electric,None,FALSE,2,FALSE,90,75,85,115,90,55,510,190,265,Special,High,0,FALSE
+181,AmpharosMega Ampharos,Ampharos,Mega Ampharos,Mega,FALSE,Electric,Dragon,TRUE,2,FALSE,90,95,105,165,110,45,610,260,305,Special,Elite,1,TRUE
+182,Bellossom,Bellossom,NA,Base,TRUE,Grass,None,FALSE,2,FALSE,75,80,95,90,100,50,490,170,270,Special,Medium,0,FALSE
+183,Marill,Marill,NA,Base,TRUE,Water,Fairy,TRUE,2,FALSE,70,20,50,20,50,40,250,40,170,Balanced,Very low,0,FALSE
+184,Azumarill,Azumarill,NA,Base,TRUE,Water,Fairy,TRUE,2,FALSE,100,50,80,60,80,50,420,110,260,Special,Medium,0,FALSE
+185,Sudowoodo,Sudowoodo,NA,Base,TRUE,Rock,None,FALSE,2,FALSE,70,100,115,30,65,30,410,130,250,Physical,Medium,0,FALSE
+186,Politoed,Politoed,NA,Base,TRUE,Water,None,FALSE,2,FALSE,90,75,75,90,100,70,500,165,265,Special,High,0,FALSE
+187,Hoppip,Hoppip,NA,Base,TRUE,Grass,Flying,TRUE,2,FALSE,35,35,40,35,55,50,250,70,130,Balanced,Very low,0,FALSE
+188,Skiploom,Skiploom,NA,Base,TRUE,Grass,Flying,TRUE,2,FALSE,55,45,50,45,65,80,340,90,170,Balanced,Low,0,FALSE
+189,Jumpluff,Jumpluff,NA,Base,TRUE,Grass,Flying,TRUE,2,FALSE,75,55,70,55,95,110,460,110,240,Balanced,Medium,0,FALSE
+190,Aipom,Aipom,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,55,70,55,40,55,85,360,110,165,Physical,Low,0,FALSE
+191,Sunkern,Sunkern,NA,Base,TRUE,Grass,None,FALSE,2,FALSE,30,30,30,30,30,30,180,60,90,Balanced,Very low,0,FALSE
+192,Sunflora,Sunflora,NA,Base,TRUE,Grass,None,FALSE,2,FALSE,75,75,55,105,85,30,425,180,215,Special,Medium,0,FALSE
+193,Yanma,Yanma,NA,Base,TRUE,Bug,Flying,TRUE,2,FALSE,65,65,45,75,45,95,390,140,155,Special,Low,0,FALSE
+194,Wooper,Wooper,NA,Base,TRUE,Water,Ground,TRUE,2,FALSE,55,45,45,25,25,15,210,70,125,Physical,Very low,0,FALSE
+195,Quagsire,Quagsire,NA,Base,TRUE,Water,Ground,TRUE,2,FALSE,95,85,85,65,65,35,430,150,245,Physical,Medium,0,FALSE
+196,Espeon,Espeon,NA,Base,TRUE,Psychic,None,FALSE,2,FALSE,65,65,60,130,95,110,525,195,220,Special,High,0,FALSE
+197,Umbreon,Umbreon,NA,Base,TRUE,Dark,None,FALSE,2,FALSE,95,65,110,60,130,65,525,125,335,Physical,High,0,FALSE
+198,Murkrow,Murkrow,NA,Base,TRUE,Dark,Flying,TRUE,2,FALSE,60,85,42,85,42,91,405,170,144,Balanced,Medium,0,FALSE
+199,Slowking,Slowking,NA,Base,TRUE,Water,Psychic,TRUE,2,FALSE,95,75,80,100,110,30,490,175,285,Special,Medium,0,FALSE
+200,Misdreavus,Misdreavus,NA,Base,TRUE,Ghost,None,FALSE,2,FALSE,60,60,60,85,85,85,435,145,205,Special,Medium,0,FALSE
+201,Unown,Unown,NA,Base,TRUE,Psychic,None,FALSE,2,FALSE,48,72,48,72,48,48,336,144,144,Balanced,Low,0,FALSE
+202,Wobbuffet,Wobbuffet,NA,Base,TRUE,Psychic,None,FALSE,2,FALSE,190,33,58,33,58,33,405,66,306,Balanced,Medium,1,TRUE
+203,Girafarig,Girafarig,NA,Base,TRUE,Normal,Psychic,TRUE,2,FALSE,70,80,65,90,65,85,455,170,200,Special,Medium,0,FALSE
+204,Pineco,Pineco,NA,Base,TRUE,Bug,None,FALSE,2,FALSE,50,65,90,35,35,15,290,100,175,Physical,Very low,0,FALSE
+205,Forretress,Forretress,NA,Base,TRUE,Bug,Steel,TRUE,2,FALSE,75,90,140,60,60,40,465,150,275,Physical,Medium,0,FALSE
+206,Dunsparce,Dunsparce,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,100,70,70,65,65,45,415,135,235,Physical,Medium,0,FALSE
+207,Gligar,Gligar,NA,Base,TRUE,Ground,Flying,TRUE,2,FALSE,65,75,105,35,65,85,430,110,235,Physical,Medium,0,FALSE
+208,Steelix,Steelix,NA,Base,TRUE,Steel,Ground,TRUE,2,FALSE,75,85,200,55,65,30,510,140,340,Physical,High,1,TRUE
+208,SteelixMega Steelix,Steelix,Mega Steelix,Mega,FALSE,Steel,Ground,TRUE,2,FALSE,75,125,230,55,95,30,610,180,400,Physical,Elite,1,TRUE
+209,Snubbull,Snubbull,NA,Base,TRUE,Fairy,None,FALSE,2,FALSE,60,80,50,40,40,30,300,120,150,Physical,Low,0,FALSE
+210,Granbull,Granbull,NA,Base,TRUE,Fairy,None,FALSE,2,FALSE,90,120,75,60,60,45,450,180,225,Physical,Medium,0,FALSE
+211,Qwilfish,Qwilfish,NA,Base,TRUE,Water,Poison,TRUE,2,FALSE,65,95,75,55,55,85,430,150,195,Physical,Medium,0,FALSE
+212,Scizor,Scizor,NA,Base,TRUE,Bug,Steel,TRUE,2,FALSE,70,130,100,55,80,65,500,185,250,Physical,High,0,FALSE
+212,ScizorMega Scizor,Scizor,Mega Scizor,Mega,FALSE,Bug,Steel,TRUE,2,FALSE,70,150,140,65,100,75,600,215,310,Physical,Elite,0,FALSE
+213,Shuckle,Shuckle,NA,Base,TRUE,Bug,Rock,TRUE,2,FALSE,20,10,230,10,230,5,505,20,480,Balanced,High,2,TRUE
+214,Heracross,Heracross,NA,Base,TRUE,Bug,Fighting,TRUE,2,FALSE,80,125,75,40,95,85,500,165,250,Physical,High,0,FALSE
+214,HeracrossMega Heracross,Heracross,Mega Heracross,Mega,FALSE,Bug,Fighting,TRUE,2,FALSE,80,185,115,40,105,75,600,225,300,Physical,Elite,1,TRUE
+215,Sneasel,Sneasel,NA,Base,TRUE,Dark,Ice,TRUE,2,FALSE,55,95,55,35,75,115,430,130,185,Physical,Medium,0,FALSE
+216,Teddiursa,Teddiursa,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,60,80,50,50,50,40,330,130,160,Physical,Low,0,FALSE
+217,Ursaring,Ursaring,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,90,130,75,75,75,55,500,205,240,Physical,High,0,FALSE
+218,Slugma,Slugma,NA,Base,TRUE,Fire,None,FALSE,2,FALSE,40,40,40,70,40,20,250,110,120,Special,Very low,0,FALSE
+219,Magcargo,Magcargo,NA,Base,TRUE,Fire,Rock,TRUE,2,FALSE,50,50,120,80,80,30,410,130,250,Special,Medium,0,FALSE
+220,Swinub,Swinub,NA,Base,TRUE,Ice,Ground,TRUE,2,FALSE,50,50,40,30,30,50,250,80,120,Physical,Very low,0,FALSE
+221,Piloswine,Piloswine,NA,Base,TRUE,Ice,Ground,TRUE,2,FALSE,100,100,80,60,60,50,450,160,240,Physical,Medium,0,FALSE
+222,Corsola,Corsola,NA,Base,TRUE,Water,Rock,TRUE,2,FALSE,55,55,85,65,85,35,380,120,225,Special,Low,0,FALSE
+223,Remoraid,Remoraid,NA,Base,TRUE,Water,None,FALSE,2,FALSE,35,65,35,65,35,65,300,130,105,Balanced,Low,0,FALSE
+224,Octillery,Octillery,NA,Base,TRUE,Water,None,FALSE,2,FALSE,75,105,75,105,75,45,480,210,225,Balanced,Medium,0,FALSE
+225,Delibird,Delibird,NA,Base,TRUE,Ice,Flying,TRUE,2,FALSE,45,55,45,65,45,75,330,120,135,Special,Low,0,FALSE
+226,Mantine,Mantine,NA,Base,TRUE,Water,Flying,TRUE,2,FALSE,65,40,70,80,140,70,465,120,275,Special,Medium,0,FALSE
+227,Skarmory,Skarmory,NA,Base,TRUE,Steel,Flying,TRUE,2,FALSE,65,80,140,40,70,70,465,120,275,Physical,Medium,0,FALSE
+228,Houndour,Houndour,NA,Base,TRUE,Dark,Fire,TRUE,2,FALSE,45,60,30,80,50,65,330,140,125,Special,Low,0,FALSE
+229,Houndoom,Houndoom,NA,Base,TRUE,Dark,Fire,TRUE,2,FALSE,75,90,50,110,80,95,500,200,205,Special,High,0,FALSE
+229,HoundoomMega Houndoom,Houndoom,Mega Houndoom,Mega,FALSE,Dark,Fire,TRUE,2,FALSE,75,90,90,140,90,115,600,230,255,Special,Elite,0,FALSE
+230,Kingdra,Kingdra,NA,Base,TRUE,Water,Dragon,TRUE,2,FALSE,75,95,95,95,95,85,540,190,265,Balanced,High,0,FALSE
+231,Phanpy,Phanpy,NA,Base,TRUE,Ground,None,FALSE,2,FALSE,90,60,60,40,40,40,330,100,190,Physical,Low,0,FALSE
+232,Donphan,Donphan,NA,Base,TRUE,Ground,None,FALSE,2,FALSE,90,120,120,60,60,50,500,180,270,Physical,High,0,FALSE
+233,Porygon2,Porygon2,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,85,80,90,105,95,60,515,185,270,Special,High,0,FALSE
+234,Stantler,Stantler,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,73,95,62,85,65,85,465,180,200,Physical,Medium,0,FALSE
+235,Smeargle,Smeargle,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,55,20,35,20,45,75,250,40,135,Balanced,Very low,0,FALSE
+236,Tyrogue,Tyrogue,NA,Base,TRUE,Fighting,None,FALSE,2,FALSE,35,35,35,35,35,35,210,70,105,Balanced,Very low,0,FALSE
+237,Hitmontop,Hitmontop,NA,Base,TRUE,Fighting,None,FALSE,2,FALSE,50,95,95,35,110,70,455,130,255,Physical,Medium,0,FALSE
+238,Smoochum,Smoochum,NA,Base,TRUE,Ice,Psychic,TRUE,2,FALSE,45,30,15,85,65,65,305,115,125,Special,Low,0,FALSE
+239,Elekid,Elekid,NA,Base,TRUE,Electric,None,FALSE,2,FALSE,45,63,37,65,55,95,360,128,137,Special,Low,0,FALSE
+240,Magby,Magby,NA,Base,TRUE,Fire,None,FALSE,2,FALSE,45,75,37,70,55,83,365,145,137,Physical,Low,0,FALSE
+241,Miltank,Miltank,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,95,80,105,40,70,100,490,120,270,Physical,Medium,0,FALSE
+242,Blissey,Blissey,NA,Base,TRUE,Normal,None,FALSE,2,FALSE,255,10,10,75,135,55,540,85,400,Special,High,1,TRUE
+243,Raikou,Raikou,NA,Base,TRUE,Electric,None,FALSE,2,TRUE,90,85,75,115,100,115,580,200,265,Special,High,0,FALSE
+244,Entei,Entei,NA,Base,TRUE,Fire,None,FALSE,2,TRUE,115,115,85,90,75,100,580,205,275,Physical,High,0,FALSE
+245,Suicune,Suicune,NA,Base,TRUE,Water,None,FALSE,2,TRUE,100,75,115,90,115,85,580,165,330,Special,High,0,FALSE
+246,Larvitar,Larvitar,NA,Base,TRUE,Rock,Ground,TRUE,2,FALSE,50,64,50,45,50,41,300,109,150,Physical,Low,0,FALSE
+247,Pupitar,Pupitar,NA,Base,TRUE,Rock,Ground,TRUE,2,FALSE,70,84,70,65,70,51,410,149,210,Physical,Medium,0,FALSE
+248,Tyranitar,Tyranitar,NA,Base,TRUE,Rock,Dark,TRUE,2,FALSE,100,134,110,95,100,61,600,229,310,Physical,Elite,0,FALSE
+248,TyranitarMega Tyranitar,Tyranitar,Mega Tyranitar,Mega,FALSE,Rock,Dark,TRUE,2,FALSE,100,164,150,95,120,71,700,259,370,Physical,Elite,0,FALSE
+249,Lugia,Lugia,NA,Base,TRUE,Psychic,Flying,TRUE,2,TRUE,106,90,130,90,154,110,680,180,390,Balanced,Elite,1,TRUE
+250,Ho-oh,Ho-oh,NA,Base,TRUE,Fire,Flying,TRUE,2,TRUE,106,130,90,110,154,90,680,240,350,Physical,Elite,1,TRUE
+251,Celebi,Celebi,NA,Base,TRUE,Psychic,Grass,TRUE,2,FALSE,100,100,100,100,100,100,600,200,300,Balanced,Elite,0,FALSE
+252,Treecko,Treecko,NA,Base,TRUE,Grass,None,FALSE,3,FALSE,40,45,35,65,55,70,310,110,130,Special,Low,0,FALSE
+253,Grovyle,Grovyle,NA,Base,TRUE,Grass,None,FALSE,3,FALSE,50,65,45,85,65,95,405,150,160,Special,Medium,0,FALSE
+254,Sceptile,Sceptile,NA,Base,TRUE,Grass,None,FALSE,3,FALSE,70,85,65,105,85,120,530,190,220,Special,High,0,FALSE
+254,SceptileMega Sceptile,Sceptile,Mega Sceptile,Mega,FALSE,Grass,Dragon,TRUE,3,FALSE,70,110,75,145,85,145,630,255,230,Special,Elite,0,FALSE
+255,Torchic,Torchic,NA,Base,TRUE,Fire,None,FALSE,3,FALSE,45,60,40,70,50,45,310,130,135,Special,Low,0,FALSE
+256,Combusken,Combusken,NA,Base,TRUE,Fire,Fighting,TRUE,3,FALSE,60,85,60,85,60,55,405,170,180,Balanced,Medium,0,FALSE
+257,Blaziken,Blaziken,NA,Base,TRUE,Fire,Fighting,TRUE,3,FALSE,80,120,70,110,70,80,530,230,220,Physical,High,0,FALSE
+257,BlazikenMega Blaziken,Blaziken,Mega Blaziken,Mega,FALSE,Fire,Fighting,TRUE,3,FALSE,80,160,80,130,80,100,630,290,240,Physical,Elite,0,FALSE
+258,Mudkip,Mudkip,NA,Base,TRUE,Water,None,FALSE,3,FALSE,50,70,50,50,50,40,310,120,150,Physical,Low,0,FALSE
+259,Marshtomp,Marshtomp,NA,Base,TRUE,Water,Ground,TRUE,3,FALSE,70,85,70,60,70,50,405,145,210,Physical,Medium,0,FALSE
+260,Swampert,Swampert,NA,Base,TRUE,Water,Ground,TRUE,3,FALSE,100,110,90,85,90,60,535,195,280,Physical,High,0,FALSE
+260,SwampertMega Swampert,Swampert,Mega Swampert,Mega,FALSE,Water,Ground,TRUE,3,FALSE,100,150,110,95,110,70,635,245,320,Physical,Elite,0,FALSE
+261,Poochyena,Poochyena,NA,Base,TRUE,Dark,None,FALSE,3,FALSE,35,55,35,30,30,35,220,85,100,Physical,Very low,0,FALSE
+262,Mightyena,Mightyena,NA,Base,TRUE,Dark,None,FALSE,3,FALSE,70,90,70,60,60,70,420,150,200,Physical,Medium,0,FALSE
+263,Zigzagoon,Zigzagoon,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,38,30,41,30,41,60,240,60,120,Balanced,Very low,0,FALSE
+264,Linoone,Linoone,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,78,70,61,50,61,100,420,120,200,Physical,Medium,0,FALSE
+265,Wurmple,Wurmple,NA,Base,TRUE,Bug,None,FALSE,3,FALSE,45,45,35,20,30,20,195,65,110,Physical,Very low,0,FALSE
+266,Silcoon,Silcoon,NA,Base,TRUE,Bug,None,FALSE,3,FALSE,50,35,55,25,25,15,205,60,130,Physical,Very low,0,FALSE
+267,Beautifly,Beautifly,NA,Base,TRUE,Bug,Flying,TRUE,3,FALSE,60,70,50,100,50,65,395,170,160,Special,Low,0,FALSE
+268,Cascoon,Cascoon,NA,Base,TRUE,Bug,None,FALSE,3,FALSE,50,35,55,25,25,15,205,60,130,Physical,Very low,0,FALSE
+269,Dustox,Dustox,NA,Base,TRUE,Bug,Poison,TRUE,3,FALSE,60,50,70,50,90,65,385,100,220,Balanced,Low,0,FALSE
+270,Lotad,Lotad,NA,Base,TRUE,Water,Grass,TRUE,3,FALSE,40,30,30,40,50,30,220,70,120,Special,Very low,0,FALSE
+271,Lombre,Lombre,NA,Base,TRUE,Water,Grass,TRUE,3,FALSE,60,50,50,60,70,50,340,110,180,Special,Low,0,FALSE
+272,Ludicolo,Ludicolo,NA,Base,TRUE,Water,Grass,TRUE,3,FALSE,80,70,70,90,100,70,480,160,250,Special,Medium,0,FALSE
+273,Seedot,Seedot,NA,Base,TRUE,Grass,None,FALSE,3,FALSE,40,40,50,30,30,30,220,70,120,Physical,Very low,0,FALSE
+274,Nuzleaf,Nuzleaf,NA,Base,TRUE,Grass,Dark,TRUE,3,FALSE,70,70,40,60,40,60,340,130,150,Physical,Low,0,FALSE
+275,Shiftry,Shiftry,NA,Base,TRUE,Grass,Dark,TRUE,3,FALSE,90,100,60,90,60,80,480,190,210,Physical,Medium,0,FALSE
+276,Taillow,Taillow,NA,Base,TRUE,Normal,Flying,TRUE,3,FALSE,40,55,30,30,30,85,270,85,100,Physical,Very low,0,FALSE
+277,Swellow,Swellow,NA,Base,TRUE,Normal,Flying,TRUE,3,FALSE,60,85,60,50,50,125,430,135,170,Physical,Medium,0,FALSE
+278,Wingull,Wingull,NA,Base,TRUE,Water,Flying,TRUE,3,FALSE,40,30,30,55,30,85,270,85,100,Special,Very low,0,FALSE
+279,Pelipper,Pelipper,NA,Base,TRUE,Water,Flying,TRUE,3,FALSE,60,50,100,85,70,65,430,135,230,Special,Medium,0,FALSE
+280,Ralts,Ralts,NA,Base,TRUE,Psychic,Fairy,TRUE,3,FALSE,28,25,25,45,35,40,198,70,88,Special,Very low,0,FALSE
+281,Kirlia,Kirlia,NA,Base,TRUE,Psychic,Fairy,TRUE,3,FALSE,38,35,35,65,55,50,278,100,128,Special,Very low,0,FALSE
+282,Gardevoir,Gardevoir,NA,Base,TRUE,Psychic,Fairy,TRUE,3,FALSE,68,65,65,125,115,80,518,190,248,Special,High,0,FALSE
+282,GardevoirMega Gardevoir,Gardevoir,Mega Gardevoir,Mega,FALSE,Psychic,Fairy,TRUE,3,FALSE,68,85,65,165,135,100,618,250,268,Special,Elite,1,TRUE
+283,Surskit,Surskit,NA,Base,TRUE,Bug,Water,TRUE,3,FALSE,40,30,32,50,52,65,269,80,124,Special,Very low,0,FALSE
+284,Masquerain,Masquerain,NA,Base,TRUE,Bug,Flying,TRUE,3,FALSE,70,60,62,80,82,60,414,140,214,Special,Medium,0,FALSE
+285,Shroomish,Shroomish,NA,Base,TRUE,Grass,None,FALSE,3,FALSE,60,40,60,40,60,35,295,80,180,Balanced,Very low,0,FALSE
+286,Breloom,Breloom,NA,Base,TRUE,Grass,Fighting,TRUE,3,FALSE,60,130,80,60,60,70,460,190,200,Physical,Medium,0,FALSE
+287,Slakoth,Slakoth,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,60,60,60,35,35,30,280,95,155,Physical,Very low,0,FALSE
+288,Vigoroth,Vigoroth,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,80,80,80,55,55,90,440,135,215,Physical,Medium,0,FALSE
+289,Slaking,Slaking,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,150,160,100,95,65,100,670,255,315,Physical,Elite,1,TRUE
+290,Nincada,Nincada,NA,Base,TRUE,Bug,Ground,TRUE,3,FALSE,31,45,90,30,30,40,266,75,151,Physical,Very low,0,FALSE
+291,Ninjask,Ninjask,NA,Base,TRUE,Bug,Flying,TRUE,3,FALSE,61,90,45,50,50,160,456,140,156,Physical,Medium,1,TRUE
+292,Shedinja,Shedinja,NA,Base,TRUE,Bug,Ghost,TRUE,3,FALSE,1,90,45,30,30,40,236,120,76,Physical,Very low,1,TRUE
+293,Whismur,Whismur,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,64,51,23,51,23,28,240,102,110,Balanced,Very low,0,FALSE
+294,Loudred,Loudred,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,84,71,43,71,43,48,360,142,170,Balanced,Low,0,FALSE
+295,Exploud,Exploud,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,104,91,63,91,73,68,490,182,240,Balanced,Medium,0,FALSE
+296,Makuhita,Makuhita,NA,Base,TRUE,Fighting,None,FALSE,3,FALSE,72,60,30,20,30,25,237,80,132,Physical,Very low,0,FALSE
+297,Hariyama,Hariyama,NA,Base,TRUE,Fighting,None,FALSE,3,FALSE,144,120,60,40,60,50,474,160,264,Physical,Medium,1,TRUE
+298,Azurill,Azurill,NA,Base,TRUE,Normal,Fairy,TRUE,3,FALSE,50,20,40,20,40,20,190,40,130,Balanced,Very low,0,FALSE
+299,Nosepass,Nosepass,NA,Base,TRUE,Rock,None,FALSE,3,FALSE,30,45,135,45,90,30,375,90,255,Balanced,Low,0,FALSE
+300,Skitty,Skitty,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,50,45,45,35,35,50,260,80,130,Physical,Very low,0,FALSE
+301,Delcatty,Delcatty,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,70,65,65,55,55,70,380,120,190,Physical,Low,0,FALSE
+302,Sableye,Sableye,NA,Base,TRUE,Dark,Ghost,TRUE,3,FALSE,50,75,75,65,65,50,380,140,190,Physical,Low,0,FALSE
+302,SableyeMega Sableye,Sableye,Mega Sableye,Mega,FALSE,Dark,Ghost,TRUE,3,FALSE,50,85,125,85,115,20,480,170,290,Balanced,Medium,0,FALSE
+303,Mawile,Mawile,NA,Base,TRUE,Steel,Fairy,TRUE,3,FALSE,50,85,85,55,55,50,380,140,190,Physical,Low,0,FALSE
+303,MawileMega Mawile,Mawile,Mega Mawile,Mega,FALSE,Steel,Fairy,TRUE,3,FALSE,50,105,125,55,95,50,480,160,270,Physical,Medium,0,FALSE
+304,Aron,Aron,NA,Base,TRUE,Steel,Rock,TRUE,3,FALSE,50,70,100,40,40,30,330,110,190,Physical,Low,0,FALSE
+305,Lairon,Lairon,NA,Base,TRUE,Steel,Rock,TRUE,3,FALSE,60,90,140,50,50,40,430,140,250,Physical,Medium,0,FALSE
+306,Aggron,Aggron,NA,Base,TRUE,Steel,Rock,TRUE,3,FALSE,70,110,180,60,60,50,530,170,310,Physical,High,1,TRUE
+306,AggronMega Aggron,Aggron,Mega Aggron,Mega,FALSE,Steel,None,FALSE,3,FALSE,70,140,230,60,80,50,630,200,380,Physical,Elite,1,TRUE
+307,Meditite,Meditite,NA,Base,TRUE,Fighting,Psychic,TRUE,3,FALSE,30,40,55,40,55,60,280,80,140,Balanced,Very low,0,FALSE
+308,Medicham,Medicham,NA,Base,TRUE,Fighting,Psychic,TRUE,3,FALSE,60,60,75,60,75,80,410,120,210,Balanced,Medium,0,FALSE
+308,MedichamMega Medicham,Medicham,Mega Medicham,Mega,FALSE,Fighting,Psychic,TRUE,3,FALSE,60,100,85,80,85,100,510,180,230,Physical,High,0,FALSE
+309,Electrike,Electrike,NA,Base,TRUE,Electric,None,FALSE,3,FALSE,40,45,40,65,40,65,295,110,120,Special,Very low,0,FALSE
+310,Manectric,Manectric,NA,Base,TRUE,Electric,None,FALSE,3,FALSE,70,75,60,105,60,105,475,180,190,Special,Medium,0,FALSE
+310,ManectricMega Manectric,Manectric,Mega Manectric,Mega,FALSE,Electric,None,FALSE,3,FALSE,70,75,80,135,80,135,575,210,230,Special,High,0,FALSE
+311,Plusle,Plusle,NA,Base,TRUE,Electric,None,FALSE,3,FALSE,60,50,40,85,75,95,405,135,175,Special,Medium,0,FALSE
+312,Minun,Minun,NA,Base,TRUE,Electric,None,FALSE,3,FALSE,60,40,50,75,85,95,405,115,195,Special,Medium,0,FALSE
+313,Volbeat,Volbeat,NA,Base,TRUE,Bug,None,FALSE,3,FALSE,65,73,55,47,75,85,400,120,195,Physical,Medium,0,FALSE
+314,Illumise,Illumise,NA,Base,TRUE,Bug,None,FALSE,3,FALSE,65,47,55,73,75,85,400,120,195,Special,Medium,0,FALSE
+315,Roselia,Roselia,NA,Base,TRUE,Grass,Poison,TRUE,3,FALSE,50,60,45,100,80,65,400,160,175,Special,Medium,0,FALSE
+316,Gulpin,Gulpin,NA,Base,TRUE,Poison,None,FALSE,3,FALSE,70,43,53,43,53,40,302,86,176,Balanced,Low,0,FALSE
+317,Swalot,Swalot,NA,Base,TRUE,Poison,None,FALSE,3,FALSE,100,73,83,73,83,55,467,146,266,Balanced,Medium,0,FALSE
+318,Carvanha,Carvanha,NA,Base,TRUE,Water,Dark,TRUE,3,FALSE,45,90,20,65,20,65,305,155,85,Physical,Low,0,FALSE
+319,Sharpedo,Sharpedo,NA,Base,TRUE,Water,Dark,TRUE,3,FALSE,70,120,40,95,40,95,460,215,150,Physical,Medium,0,FALSE
+319,SharpedoMega Sharpedo,Sharpedo,Mega Sharpedo,Mega,FALSE,Water,Dark,TRUE,3,FALSE,70,140,70,110,65,105,560,250,205,Physical,High,0,FALSE
+320,Wailmer,Wailmer,NA,Base,TRUE,Water,None,FALSE,3,FALSE,130,70,35,70,35,60,400,140,200,Balanced,Medium,1,TRUE
+321,Wailord,Wailord,NA,Base,TRUE,Water,None,FALSE,3,FALSE,170,90,45,90,45,60,500,180,260,Balanced,High,1,TRUE
+322,Numel,Numel,NA,Base,TRUE,Fire,Ground,TRUE,3,FALSE,60,60,40,65,45,35,305,125,145,Special,Low,0,FALSE
+323,Camerupt,Camerupt,NA,Base,TRUE,Fire,Ground,TRUE,3,FALSE,70,100,70,105,75,40,460,205,215,Special,Medium,0,FALSE
+323,CameruptMega Camerupt,Camerupt,Mega Camerupt,Mega,FALSE,Fire,Ground,TRUE,3,FALSE,70,120,100,145,105,20,560,265,275,Special,High,0,FALSE
+324,Torkoal,Torkoal,NA,Base,TRUE,Fire,None,FALSE,3,FALSE,70,85,140,85,70,20,470,170,280,Balanced,Medium,0,FALSE
+325,Spoink,Spoink,NA,Base,TRUE,Psychic,None,FALSE,3,FALSE,60,25,35,70,80,60,330,95,175,Special,Low,0,FALSE
+326,Grumpig,Grumpig,NA,Base,TRUE,Psychic,None,FALSE,3,FALSE,80,45,65,90,110,80,470,135,255,Special,Medium,0,FALSE
+327,Spinda,Spinda,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,60,60,60,60,60,60,360,120,180,Balanced,Low,0,FALSE
+328,Trapinch,Trapinch,NA,Base,TRUE,Ground,None,FALSE,3,FALSE,45,100,45,45,45,10,290,145,135,Physical,Very low,0,FALSE
+329,Vibrava,Vibrava,NA,Base,TRUE,Ground,Dragon,TRUE,3,FALSE,50,70,50,50,50,70,340,120,150,Physical,Low,0,FALSE
+330,Flygon,Flygon,NA,Base,TRUE,Ground,Dragon,TRUE,3,FALSE,80,100,80,80,80,100,520,180,240,Physical,High,0,FALSE
+331,Cacnea,Cacnea,NA,Base,TRUE,Grass,None,FALSE,3,FALSE,50,85,40,85,40,35,335,170,130,Balanced,Low,0,FALSE
+332,Cacturne,Cacturne,NA,Base,TRUE,Grass,Dark,TRUE,3,FALSE,70,115,60,115,60,55,475,230,190,Balanced,Medium,0,FALSE
+333,Swablu,Swablu,NA,Base,TRUE,Normal,Flying,TRUE,3,FALSE,45,40,60,40,75,50,310,80,180,Balanced,Low,0,FALSE
+334,Altaria,Altaria,NA,Base,TRUE,Dragon,Flying,TRUE,3,FALSE,75,70,90,70,105,80,490,140,270,Balanced,Medium,0,FALSE
+334,AltariaMega Altaria,Altaria,Mega Altaria,Mega,FALSE,Dragon,Fairy,TRUE,3,FALSE,75,110,110,110,105,80,590,220,290,Balanced,High,0,FALSE
+335,Zangoose,Zangoose,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,73,115,60,60,60,90,458,175,193,Physical,Medium,0,FALSE
+336,Seviper,Seviper,NA,Base,TRUE,Poison,None,FALSE,3,FALSE,73,100,60,100,60,65,458,200,193,Balanced,Medium,0,FALSE
+337,Lunatone,Lunatone,NA,Base,TRUE,Rock,Psychic,TRUE,3,FALSE,70,55,65,95,85,70,440,150,220,Special,Medium,0,FALSE
+338,Solrock,Solrock,NA,Base,TRUE,Rock,Psychic,TRUE,3,FALSE,70,95,85,55,65,70,440,150,220,Physical,Medium,0,FALSE
+339,Barboach,Barboach,NA,Base,TRUE,Water,Ground,TRUE,3,FALSE,50,48,43,46,41,60,288,94,134,Physical,Very low,0,FALSE
+340,Whiscash,Whiscash,NA,Base,TRUE,Water,Ground,TRUE,3,FALSE,110,78,73,76,71,60,468,154,254,Physical,Medium,0,FALSE
+341,Corphish,Corphish,NA,Base,TRUE,Water,None,FALSE,3,FALSE,43,80,65,50,35,35,308,130,143,Physical,Low,0,FALSE
+342,Crawdaunt,Crawdaunt,NA,Base,TRUE,Water,Dark,TRUE,3,FALSE,63,120,85,90,55,55,468,210,203,Physical,Medium,0,FALSE
+343,Baltoy,Baltoy,NA,Base,TRUE,Ground,Psychic,TRUE,3,FALSE,40,40,55,40,70,55,300,80,165,Balanced,Low,0,FALSE
+344,Claydol,Claydol,NA,Base,TRUE,Ground,Psychic,TRUE,3,FALSE,60,70,105,70,120,75,500,140,285,Balanced,High,0,FALSE
+345,Lileep,Lileep,NA,Base,TRUE,Rock,Grass,TRUE,3,FALSE,66,41,77,61,87,23,355,102,230,Special,Low,0,FALSE
+346,Cradily,Cradily,NA,Base,TRUE,Rock,Grass,TRUE,3,FALSE,86,81,97,81,107,43,495,162,290,Balanced,Medium,0,FALSE
+347,Anorith,Anorith,NA,Base,TRUE,Rock,Bug,TRUE,3,FALSE,45,95,50,40,50,75,355,135,145,Physical,Low,0,FALSE
+348,Armaldo,Armaldo,NA,Base,TRUE,Rock,Bug,TRUE,3,FALSE,75,125,100,70,80,45,495,195,255,Physical,Medium,0,FALSE
+349,Feebas,Feebas,NA,Base,TRUE,Water,None,FALSE,3,FALSE,20,15,20,10,55,80,200,25,95,Physical,Very low,0,FALSE
+350,Milotic,Milotic,NA,Base,TRUE,Water,None,FALSE,3,FALSE,95,60,79,100,125,81,540,160,299,Special,High,0,FALSE
+351,Castform,Castform,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,70,70,70,70,70,70,420,140,210,Balanced,Medium,0,FALSE
+352,Kecleon,Kecleon,NA,Base,TRUE,Normal,None,FALSE,3,FALSE,60,90,70,60,120,40,440,150,250,Physical,Medium,0,FALSE
+353,Shuppet,Shuppet,NA,Base,TRUE,Ghost,None,FALSE,3,FALSE,44,75,35,63,33,45,295,138,112,Physical,Very low,0,FALSE
+354,Banette,Banette,NA,Base,TRUE,Ghost,None,FALSE,3,FALSE,64,115,65,83,63,65,455,198,192,Physical,Medium,0,FALSE
+354,BanetteMega Banette,Banette,Mega Banette,Mega,FALSE,Ghost,None,FALSE,3,FALSE,64,165,75,93,83,75,555,258,222,Physical,High,0,FALSE
+355,Duskull,Duskull,NA,Base,TRUE,Ghost,None,FALSE,3,FALSE,20,40,90,30,90,25,295,70,200,Physical,Very low,0,FALSE
+356,Dusclops,Dusclops,NA,Base,TRUE,Ghost,None,FALSE,3,FALSE,40,70,130,60,130,25,455,130,300,Physical,Medium,0,FALSE
+357,Tropius,Tropius,NA,Base,TRUE,Grass,Flying,TRUE,3,FALSE,99,68,83,72,87,51,460,140,269,Special,Medium,0,FALSE
+358,Chimecho,Chimecho,NA,Base,TRUE,Psychic,None,FALSE,3,FALSE,65,50,70,95,80,65,425,145,215,Special,Medium,0,FALSE
+359,Absol,Absol,NA,Base,TRUE,Dark,None,FALSE,3,FALSE,65,130,60,75,60,75,465,205,185,Physical,Medium,0,FALSE
+359,AbsolMega Absol,Absol,Mega Absol,Mega,FALSE,Dark,None,FALSE,3,FALSE,65,150,60,115,60,115,565,265,185,Physical,High,0,FALSE
+360,Wynaut,Wynaut,NA,Base,TRUE,Psychic,None,FALSE,3,FALSE,95,23,48,23,48,23,260,46,191,Balanced,Very low,0,FALSE
+361,Snorunt,Snorunt,NA,Base,TRUE,Ice,None,FALSE,3,FALSE,50,50,50,50,50,50,300,100,150,Balanced,Low,0,FALSE
+362,Glalie,Glalie,NA,Base,TRUE,Ice,None,FALSE,3,FALSE,80,80,80,80,80,80,480,160,240,Balanced,Medium,0,FALSE
+362,GlalieMega Glalie,Glalie,Mega Glalie,Mega,FALSE,Ice,None,FALSE,3,FALSE,80,120,80,120,80,100,580,240,240,Balanced,High,0,FALSE
+363,Spheal,Spheal,NA,Base,TRUE,Ice,Water,TRUE,3,FALSE,70,40,50,55,50,25,290,95,170,Special,Very low,0,FALSE
+364,Sealeo,Sealeo,NA,Base,TRUE,Ice,Water,TRUE,3,FALSE,90,60,70,75,70,45,410,135,230,Special,Medium,0,FALSE
+365,Walrein,Walrein,NA,Base,TRUE,Ice,Water,TRUE,3,FALSE,110,80,90,95,90,65,530,175,290,Special,High,0,FALSE
+366,Clamperl,Clamperl,NA,Base,TRUE,Water,None,FALSE,3,FALSE,35,64,85,74,55,32,345,138,175,Special,Low,0,FALSE
+367,Huntail,Huntail,NA,Base,TRUE,Water,None,FALSE,3,FALSE,55,104,105,94,75,52,485,198,235,Physical,Medium,0,FALSE
+368,Gorebyss,Gorebyss,NA,Base,TRUE,Water,None,FALSE,3,FALSE,55,84,105,114,75,52,485,198,235,Special,Medium,0,FALSE
+369,Relicanth,Relicanth,NA,Base,TRUE,Water,Rock,TRUE,3,FALSE,100,90,130,45,65,55,485,135,295,Physical,Medium,0,FALSE
+370,Luvdisc,Luvdisc,NA,Base,TRUE,Water,None,FALSE,3,FALSE,43,30,55,40,65,97,330,70,163,Special,Low,0,FALSE
+371,Bagon,Bagon,NA,Base,TRUE,Dragon,None,FALSE,3,FALSE,45,75,60,40,30,50,300,115,135,Physical,Low,0,FALSE
+372,Shelgon,Shelgon,NA,Base,TRUE,Dragon,None,FALSE,3,FALSE,65,95,100,60,50,50,420,155,215,Physical,Medium,0,FALSE
+373,Salamence,Salamence,NA,Base,TRUE,Dragon,Flying,TRUE,3,FALSE,95,135,80,110,80,100,600,245,255,Physical,Elite,0,FALSE
+373,SalamenceMega Salamence,Salamence,Mega Salamence,Mega,FALSE,Dragon,Flying,TRUE,3,FALSE,95,145,130,120,90,120,700,265,315,Physical,Elite,0,FALSE
+374,Beldum,Beldum,NA,Base,TRUE,Steel,Psychic,TRUE,3,FALSE,40,55,80,35,60,30,300,90,180,Physical,Low,0,FALSE
+375,Metang,Metang,NA,Base,TRUE,Steel,Psychic,TRUE,3,FALSE,60,75,100,55,80,50,420,130,240,Physical,Medium,0,FALSE
+376,Metagross,Metagross,NA,Base,TRUE,Steel,Psychic,TRUE,3,FALSE,80,135,130,95,90,70,600,230,300,Physical,Elite,0,FALSE
+376,MetagrossMega Metagross,Metagross,Mega Metagross,Mega,FALSE,Steel,Psychic,TRUE,3,FALSE,80,145,150,105,110,110,700,250,340,Physical,Elite,0,FALSE
+377,Regirock,Regirock,NA,Base,TRUE,Rock,None,FALSE,3,TRUE,80,100,200,50,100,50,580,150,380,Physical,High,1,TRUE
+378,Regice,Regice,NA,Base,TRUE,Ice,None,FALSE,3,TRUE,80,50,100,100,200,50,580,150,380,Special,High,1,TRUE
+379,Registeel,Registeel,NA,Base,TRUE,Steel,None,FALSE,3,TRUE,80,75,150,75,150,50,580,150,380,Balanced,High,0,FALSE
+380,Latias,Latias,NA,Base,TRUE,Dragon,Psychic,TRUE,3,TRUE,80,80,90,110,130,110,600,190,300,Special,Elite,0,FALSE
+380,LatiasMega Latias,Latias,Mega Latias,Mega,FALSE,Dragon,Psychic,TRUE,3,TRUE,80,100,120,140,150,110,700,240,350,Special,Elite,0,FALSE
+381,Latios,Latios,NA,Base,TRUE,Dragon,Psychic,TRUE,3,TRUE,80,90,80,130,110,110,600,220,270,Special,Elite,0,FALSE
+381,LatiosMega Latios,Latios,Mega Latios,Mega,FALSE,Dragon,Psychic,TRUE,3,TRUE,80,130,100,160,120,110,700,290,300,Special,Elite,0,FALSE
+382,Kyogre,Kyogre,NA,Base,TRUE,Water,None,FALSE,3,TRUE,100,100,90,150,140,90,670,250,330,Special,Elite,0,FALSE
+382,KyogrePrimal Kyogre,Kyogre,Primal Kyogre,Primal,FALSE,Water,None,FALSE,3,TRUE,100,150,90,180,160,90,770,330,350,Special,Elite,2,TRUE
+383,Groudon,Groudon,NA,Base,TRUE,Ground,None,FALSE,3,TRUE,100,150,140,100,90,90,670,250,330,Physical,Elite,0,FALSE
+383,GroudonPrimal Groudon,Groudon,Primal Groudon,Primal,FALSE,Ground,Fire,TRUE,3,TRUE,100,180,160,150,90,90,770,330,350,Physical,Elite,2,TRUE
+384,Rayquaza,Rayquaza,NA,Base,TRUE,Dragon,Flying,TRUE,3,TRUE,105,150,90,150,90,95,680,300,285,Balanced,Elite,0,FALSE
+384,RayquazaMega Rayquaza,Rayquaza,Mega Rayquaza,Mega,FALSE,Dragon,Flying,TRUE,3,TRUE,105,180,100,180,100,115,780,360,305,Balanced,Elite,2,TRUE
+385,Jirachi,Jirachi,NA,Base,TRUE,Steel,Psychic,TRUE,3,TRUE,100,100,100,100,100,100,600,200,300,Balanced,Elite,0,FALSE
+386,DeoxysNormal Forme,Deoxys,Normal Forme,Alternate form,TRUE,Psychic,None,FALSE,3,TRUE,50,150,50,150,50,150,600,300,150,Balanced,Elite,0,FALSE
+386,DeoxysAttack Forme,Deoxys,Attack Forme,Alternate form,FALSE,Psychic,None,FALSE,3,TRUE,50,180,20,180,20,150,600,360,90,Balanced,Elite,2,TRUE
+386,DeoxysDefense Forme,Deoxys,Defense Forme,Alternate form,FALSE,Psychic,None,FALSE,3,TRUE,50,70,160,70,160,90,600,140,370,Balanced,Elite,2,TRUE
+386,DeoxysSpeed Forme,Deoxys,Speed Forme,Alternate form,FALSE,Psychic,None,FALSE,3,TRUE,50,95,90,95,90,180,600,190,230,Balanced,Elite,1,TRUE
+387,Turtwig,Turtwig,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,55,68,64,45,55,31,318,113,174,Physical,Low,0,FALSE
+388,Grotle,Grotle,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,75,89,85,55,65,36,405,144,225,Physical,Medium,0,FALSE
+389,Torterra,Torterra,NA,Base,TRUE,Grass,Ground,TRUE,4,FALSE,95,109,105,75,85,56,525,184,285,Physical,High,0,FALSE
+390,Chimchar,Chimchar,NA,Base,TRUE,Fire,None,FALSE,4,FALSE,44,58,44,58,44,61,309,116,132,Balanced,Low,0,FALSE
+391,Monferno,Monferno,NA,Base,TRUE,Fire,Fighting,TRUE,4,FALSE,64,78,52,78,52,81,405,156,168,Balanced,Medium,0,FALSE
+392,Infernape,Infernape,NA,Base,TRUE,Fire,Fighting,TRUE,4,FALSE,76,104,71,104,71,108,534,208,218,Balanced,High,0,FALSE
+393,Piplup,Piplup,NA,Base,TRUE,Water,None,FALSE,4,FALSE,53,51,53,61,56,40,314,112,162,Special,Low,0,FALSE
+394,Prinplup,Prinplup,NA,Base,TRUE,Water,None,FALSE,4,FALSE,64,66,68,81,76,50,405,147,208,Special,Medium,0,FALSE
+395,Empoleon,Empoleon,NA,Base,TRUE,Water,Steel,TRUE,4,FALSE,84,86,88,111,101,60,530,197,273,Special,High,0,FALSE
+396,Starly,Starly,NA,Base,TRUE,Normal,Flying,TRUE,4,FALSE,40,55,30,30,30,60,245,85,100,Physical,Very low,0,FALSE
+397,Staravia,Staravia,NA,Base,TRUE,Normal,Flying,TRUE,4,FALSE,55,75,50,40,40,80,340,115,145,Physical,Low,0,FALSE
+398,Staraptor,Staraptor,NA,Base,TRUE,Normal,Flying,TRUE,4,FALSE,85,120,70,50,60,100,485,170,215,Physical,Medium,0,FALSE
+399,Bidoof,Bidoof,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,59,45,40,35,40,31,250,80,139,Physical,Very low,0,FALSE
+400,Bibarel,Bibarel,NA,Base,TRUE,Normal,Water,TRUE,4,FALSE,79,85,60,55,60,71,410,140,199,Physical,Medium,0,FALSE
+401,Kricketot,Kricketot,NA,Base,TRUE,Bug,None,FALSE,4,FALSE,37,25,41,25,41,25,194,50,119,Balanced,Very low,0,FALSE
+402,Kricketune,Kricketune,NA,Base,TRUE,Bug,None,FALSE,4,FALSE,77,85,51,55,51,65,384,140,179,Physical,Low,0,FALSE
+403,Shinx,Shinx,NA,Base,TRUE,Electric,None,FALSE,4,FALSE,45,65,34,40,34,45,263,105,113,Physical,Very low,0,FALSE
+404,Luxio,Luxio,NA,Base,TRUE,Electric,None,FALSE,4,FALSE,60,85,49,60,49,60,363,145,158,Physical,Low,0,FALSE
+405,Luxray,Luxray,NA,Base,TRUE,Electric,None,FALSE,4,FALSE,80,120,79,95,79,70,523,215,238,Physical,High,0,FALSE
+406,Budew,Budew,NA,Base,TRUE,Grass,Poison,TRUE,4,FALSE,40,30,35,50,70,55,280,80,145,Special,Very low,0,FALSE
+407,Roserade,Roserade,NA,Base,TRUE,Grass,Poison,TRUE,4,FALSE,60,70,65,125,105,90,515,195,230,Special,High,0,FALSE
+408,Cranidos,Cranidos,NA,Base,TRUE,Rock,None,FALSE,4,FALSE,67,125,40,30,30,58,350,155,137,Physical,Low,0,FALSE
+409,Rampardos,Rampardos,NA,Base,TRUE,Rock,None,FALSE,4,FALSE,97,165,60,65,50,58,495,230,207,Physical,Medium,0,FALSE
+410,Shieldon,Shieldon,NA,Base,TRUE,Rock,Steel,TRUE,4,FALSE,30,42,118,42,88,30,350,84,236,Balanced,Low,0,FALSE
+411,Bastiodon,Bastiodon,NA,Base,TRUE,Rock,Steel,TRUE,4,FALSE,60,52,168,47,138,30,495,99,366,Physical,Medium,1,TRUE
+412,Burmy,Burmy,NA,Base,TRUE,Bug,None,FALSE,4,FALSE,40,29,45,29,45,36,224,58,130,Balanced,Very low,0,FALSE
+413,WormadamPlant Cloak,Wormadam,Plant Cloak,Alternate form,TRUE,Bug,Grass,TRUE,4,FALSE,60,59,85,79,105,36,424,138,250,Special,Medium,0,FALSE
+413,WormadamSandy Cloak,Wormadam,Sandy Cloak,Alternate form,FALSE,Bug,Ground,TRUE,4,FALSE,60,79,105,59,85,36,424,138,250,Physical,Medium,0,FALSE
+413,WormadamTrash Cloak,Wormadam,Trash Cloak,Alternate form,FALSE,Bug,Steel,TRUE,4,FALSE,60,69,95,69,95,36,424,138,250,Balanced,Medium,0,FALSE
+414,Mothim,Mothim,NA,Base,TRUE,Bug,Flying,TRUE,4,FALSE,70,94,50,94,50,66,424,188,170,Balanced,Medium,0,FALSE
+415,Combee,Combee,NA,Base,TRUE,Bug,Flying,TRUE,4,FALSE,30,30,42,30,42,70,244,60,114,Balanced,Very low,0,FALSE
+416,Vespiquen,Vespiquen,NA,Base,TRUE,Bug,Flying,TRUE,4,FALSE,70,80,102,80,102,40,474,160,274,Balanced,Medium,0,FALSE
+417,Pachirisu,Pachirisu,NA,Base,TRUE,Electric,None,FALSE,4,FALSE,60,45,70,45,90,95,405,90,220,Balanced,Medium,0,FALSE
+418,Buizel,Buizel,NA,Base,TRUE,Water,None,FALSE,4,FALSE,55,65,35,60,30,85,330,125,120,Physical,Low,0,FALSE
+419,Floatzel,Floatzel,NA,Base,TRUE,Water,None,FALSE,4,FALSE,85,105,55,85,50,115,495,190,190,Physical,Medium,0,FALSE
+420,Cherubi,Cherubi,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,45,35,45,62,53,35,275,97,143,Special,Very low,0,FALSE
+421,Cherrim,Cherrim,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,70,60,70,87,78,85,450,147,218,Special,Medium,0,FALSE
+422,Shellos,Shellos,NA,Base,TRUE,Water,None,FALSE,4,FALSE,76,48,48,57,62,34,325,105,186,Special,Low,0,FALSE
+423,Gastrodon,Gastrodon,NA,Base,TRUE,Water,Ground,TRUE,4,FALSE,111,83,68,92,82,39,475,175,261,Special,Medium,0,FALSE
+424,Ambipom,Ambipom,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,75,100,66,60,66,115,482,160,207,Physical,Medium,0,FALSE
+425,Drifloon,Drifloon,NA,Base,TRUE,Ghost,Flying,TRUE,4,FALSE,90,50,34,60,44,70,348,110,168,Special,Low,0,FALSE
+426,Drifblim,Drifblim,NA,Base,TRUE,Ghost,Flying,TRUE,4,FALSE,150,80,44,90,54,80,498,170,248,Special,Medium,1,TRUE
+427,Buneary,Buneary,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,55,66,44,44,56,85,350,110,155,Physical,Low,0,FALSE
+428,Lopunny,Lopunny,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,65,76,84,54,96,105,480,130,245,Physical,Medium,0,FALSE
+428,LopunnyMega Lopunny,Lopunny,Mega Lopunny,Mega,FALSE,Normal,Fighting,TRUE,4,FALSE,65,136,94,54,96,135,580,190,255,Physical,High,0,FALSE
+429,Mismagius,Mismagius,NA,Base,TRUE,Ghost,None,FALSE,4,FALSE,60,60,60,105,105,105,495,165,225,Special,Medium,0,FALSE
+430,Honchkrow,Honchkrow,NA,Base,TRUE,Dark,Flying,TRUE,4,FALSE,100,125,52,105,52,71,505,230,204,Physical,High,0,FALSE
+431,Glameow,Glameow,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,49,55,42,42,37,85,310,97,128,Physical,Low,0,FALSE
+432,Purugly,Purugly,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,71,82,64,64,59,112,452,146,194,Physical,Medium,0,FALSE
+433,Chingling,Chingling,NA,Base,TRUE,Psychic,None,FALSE,4,FALSE,45,30,50,65,50,45,285,95,145,Special,Very low,0,FALSE
+434,Stunky,Stunky,NA,Base,TRUE,Poison,Dark,TRUE,4,FALSE,63,63,47,41,41,74,329,104,151,Physical,Low,0,FALSE
+435,Skuntank,Skuntank,NA,Base,TRUE,Poison,Dark,TRUE,4,FALSE,103,93,67,71,61,84,479,164,231,Physical,Medium,0,FALSE
+436,Bronzor,Bronzor,NA,Base,TRUE,Steel,Psychic,TRUE,4,FALSE,57,24,86,24,86,23,300,48,229,Balanced,Low,0,FALSE
+437,Bronzong,Bronzong,NA,Base,TRUE,Steel,Psychic,TRUE,4,FALSE,67,89,116,79,116,33,500,168,299,Physical,High,0,FALSE
+438,Bonsly,Bonsly,NA,Base,TRUE,Rock,None,FALSE,4,FALSE,50,80,95,10,45,10,290,90,190,Physical,Very low,0,FALSE
+439,Mime Jr.,Mime Jr.,NA,Base,TRUE,Psychic,Fairy,TRUE,4,FALSE,20,25,45,70,90,60,310,95,155,Special,Low,0,FALSE
+440,Happiny,Happiny,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,100,5,5,15,65,30,220,20,170,Special,Very low,0,FALSE
+441,Chatot,Chatot,NA,Base,TRUE,Normal,Flying,TRUE,4,FALSE,76,65,45,92,42,91,411,157,163,Special,Medium,0,FALSE
+442,Spiritomb,Spiritomb,NA,Base,TRUE,Ghost,Dark,TRUE,4,FALSE,50,92,108,92,108,35,485,184,266,Balanced,Medium,0,FALSE
+443,Gible,Gible,NA,Base,TRUE,Dragon,Ground,TRUE,4,FALSE,58,70,45,40,45,42,300,110,148,Physical,Low,0,FALSE
+444,Gabite,Gabite,NA,Base,TRUE,Dragon,Ground,TRUE,4,FALSE,68,90,65,50,55,82,410,140,188,Physical,Medium,0,FALSE
+445,Garchomp,Garchomp,NA,Base,TRUE,Dragon,Ground,TRUE,4,FALSE,108,130,95,80,85,102,600,210,288,Physical,Elite,0,FALSE
+445,GarchompMega Garchomp,Garchomp,Mega Garchomp,Mega,FALSE,Dragon,Ground,TRUE,4,FALSE,108,170,115,120,95,92,700,290,318,Physical,Elite,1,TRUE
+446,Munchlax,Munchlax,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,135,85,40,40,85,5,390,125,260,Physical,Low,1,TRUE
+447,Riolu,Riolu,NA,Base,TRUE,Fighting,None,FALSE,4,FALSE,40,70,40,35,40,60,285,105,120,Physical,Very low,0,FALSE
+448,Lucario,Lucario,NA,Base,TRUE,Fighting,Steel,TRUE,4,FALSE,70,110,70,115,70,90,525,225,210,Special,High,0,FALSE
+448,LucarioMega Lucario,Lucario,Mega Lucario,Mega,FALSE,Fighting,Steel,TRUE,4,FALSE,70,145,88,140,70,112,625,285,228,Physical,Elite,0,FALSE
+449,Hippopotas,Hippopotas,NA,Base,TRUE,Ground,None,FALSE,4,FALSE,68,72,78,38,42,32,330,110,188,Physical,Low,0,FALSE
+450,Hippowdon,Hippowdon,NA,Base,TRUE,Ground,None,FALSE,4,FALSE,108,112,118,68,72,47,525,180,298,Physical,High,0,FALSE
+451,Skorupi,Skorupi,NA,Base,TRUE,Poison,Bug,TRUE,4,FALSE,40,50,90,30,55,65,330,80,185,Physical,Low,0,FALSE
+452,Drapion,Drapion,NA,Base,TRUE,Poison,Dark,TRUE,4,FALSE,70,90,110,60,75,95,500,150,255,Physical,High,0,FALSE
+453,Croagunk,Croagunk,NA,Base,TRUE,Poison,Fighting,TRUE,4,FALSE,48,61,40,61,40,50,300,122,128,Balanced,Low,0,FALSE
+454,Toxicroak,Toxicroak,NA,Base,TRUE,Poison,Fighting,TRUE,4,FALSE,83,106,65,86,65,85,490,192,213,Physical,Medium,0,FALSE
+455,Carnivine,Carnivine,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,74,100,72,90,72,46,454,190,218,Physical,Medium,0,FALSE
+456,Finneon,Finneon,NA,Base,TRUE,Water,None,FALSE,4,FALSE,49,49,56,49,61,66,330,98,166,Balanced,Low,0,FALSE
+457,Lumineon,Lumineon,NA,Base,TRUE,Water,None,FALSE,4,FALSE,69,69,76,69,86,91,460,138,231,Balanced,Medium,0,FALSE
+458,Mantyke,Mantyke,NA,Base,TRUE,Water,Flying,TRUE,4,FALSE,45,20,50,60,120,50,345,80,215,Special,Low,0,FALSE
+459,Snover,Snover,NA,Base,TRUE,Grass,Ice,TRUE,4,FALSE,60,62,50,62,60,40,334,124,170,Balanced,Low,0,FALSE
+460,Abomasnow,Abomasnow,NA,Base,TRUE,Grass,Ice,TRUE,4,FALSE,90,92,75,92,85,60,494,184,250,Balanced,Medium,0,FALSE
+460,AbomasnowMega Abomasnow,Abomasnow,Mega Abomasnow,Mega,FALSE,Grass,Ice,TRUE,4,FALSE,90,132,105,132,105,30,594,264,300,Balanced,High,0,FALSE
+461,Weavile,Weavile,NA,Base,TRUE,Dark,Ice,TRUE,4,FALSE,70,120,65,45,85,125,510,165,220,Physical,High,0,FALSE
+462,Magnezone,Magnezone,NA,Base,TRUE,Electric,Steel,TRUE,4,FALSE,70,70,115,130,90,60,535,200,275,Special,High,0,FALSE
+463,Lickilicky,Lickilicky,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,110,85,95,80,95,50,515,165,300,Physical,High,0,FALSE
+464,Rhyperior,Rhyperior,NA,Base,TRUE,Ground,Rock,TRUE,4,FALSE,115,140,130,55,55,40,535,195,300,Physical,High,0,FALSE
+465,Tangrowth,Tangrowth,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,100,100,125,110,50,50,535,210,275,Special,High,0,FALSE
+466,Electivire,Electivire,NA,Base,TRUE,Electric,None,FALSE,4,FALSE,75,123,67,95,85,95,540,218,227,Physical,High,0,FALSE
+467,Magmortar,Magmortar,NA,Base,TRUE,Fire,None,FALSE,4,FALSE,75,95,67,125,95,83,540,220,237,Special,High,0,FALSE
+468,Togekiss,Togekiss,NA,Base,TRUE,Fairy,Flying,TRUE,4,FALSE,85,50,95,120,115,80,545,170,295,Special,High,0,FALSE
+469,Yanmega,Yanmega,NA,Base,TRUE,Bug,Flying,TRUE,4,FALSE,86,76,86,116,56,95,515,192,228,Special,High,0,FALSE
+470,Leafeon,Leafeon,NA,Base,TRUE,Grass,None,FALSE,4,FALSE,65,110,130,60,65,95,525,170,260,Physical,High,0,FALSE
+471,Glaceon,Glaceon,NA,Base,TRUE,Ice,None,FALSE,4,FALSE,65,60,110,130,95,65,525,190,270,Special,High,0,FALSE
+472,Gliscor,Gliscor,NA,Base,TRUE,Ground,Flying,TRUE,4,FALSE,75,95,125,45,75,95,510,140,275,Physical,High,0,FALSE
+473,Mamoswine,Mamoswine,NA,Base,TRUE,Ice,Ground,TRUE,4,FALSE,110,130,80,70,60,80,530,200,250,Physical,High,0,FALSE
+474,Porygon-Z,Porygon-Z,NA,Base,TRUE,Normal,None,FALSE,4,FALSE,85,80,70,135,75,90,535,215,230,Special,High,0,FALSE
+475,Gallade,Gallade,NA,Base,TRUE,Psychic,Fighting,TRUE,4,FALSE,68,125,65,65,115,80,518,190,248,Physical,High,0,FALSE
+475,GalladeMega Gallade,Gallade,Mega Gallade,Mega,FALSE,Psychic,Fighting,TRUE,4,FALSE,68,165,95,65,115,110,618,230,278,Physical,Elite,0,FALSE
+476,Probopass,Probopass,NA,Base,TRUE,Rock,Steel,TRUE,4,FALSE,60,55,145,75,150,40,525,130,355,Special,High,0,FALSE
+477,Dusknoir,Dusknoir,NA,Base,TRUE,Ghost,None,FALSE,4,FALSE,45,100,135,65,135,45,525,165,315,Physical,High,0,FALSE
+478,Froslass,Froslass,NA,Base,TRUE,Ice,Ghost,TRUE,4,FALSE,70,80,70,80,70,110,480,160,210,Balanced,Medium,0,FALSE
+479,Rotom,Rotom,NA,Base,TRUE,Electric,Ghost,TRUE,4,FALSE,50,50,77,95,77,91,440,145,204,Special,Medium,0,FALSE
+479,RotomHeat Rotom,Rotom,Heat Rotom,Alternate form,FALSE,Electric,Fire,TRUE,4,FALSE,50,65,107,105,107,86,520,170,264,Special,High,0,FALSE
+479,RotomWash Rotom,Rotom,Wash Rotom,Alternate form,FALSE,Electric,Water,TRUE,4,FALSE,50,65,107,105,107,86,520,170,264,Special,High,0,FALSE
+479,RotomFrost Rotom,Rotom,Frost Rotom,Alternate form,FALSE,Electric,Ice,TRUE,4,FALSE,50,65,107,105,107,86,520,170,264,Special,High,0,FALSE
+479,RotomFan Rotom,Rotom,Fan Rotom,Alternate form,FALSE,Electric,Flying,TRUE,4,FALSE,50,65,107,105,107,86,520,170,264,Special,High,0,FALSE
+479,RotomMow Rotom,Rotom,Mow Rotom,Alternate form,FALSE,Electric,Grass,TRUE,4,FALSE,50,65,107,105,107,86,520,170,264,Special,High,0,FALSE
+480,Uxie,Uxie,NA,Base,TRUE,Psychic,None,FALSE,4,TRUE,75,75,130,75,130,95,580,150,335,Balanced,High,0,FALSE
+481,Mesprit,Mesprit,NA,Base,TRUE,Psychic,None,FALSE,4,TRUE,80,105,105,105,105,80,580,210,290,Balanced,High,0,FALSE
+482,Azelf,Azelf,NA,Base,TRUE,Psychic,None,FALSE,4,TRUE,75,125,70,125,70,115,580,250,215,Balanced,High,0,FALSE
+483,Dialga,Dialga,NA,Base,TRUE,Steel,Dragon,TRUE,4,TRUE,100,120,120,150,100,90,680,270,320,Special,Elite,0,FALSE
+484,Palkia,Palkia,NA,Base,TRUE,Water,Dragon,TRUE,4,TRUE,90,120,100,150,120,100,680,270,310,Special,Elite,0,FALSE
+485,Heatran,Heatran,NA,Base,TRUE,Fire,Steel,TRUE,4,TRUE,91,90,106,130,106,77,600,220,303,Special,Elite,0,FALSE
+486,Regigigas,Regigigas,NA,Base,TRUE,Normal,None,FALSE,4,TRUE,110,160,110,80,110,100,670,240,330,Physical,Elite,0,FALSE
+487,GiratinaAltered Forme,Giratina,Altered Forme,Alternate form,TRUE,Ghost,Dragon,TRUE,4,TRUE,150,100,120,100,120,90,680,200,390,Balanced,Elite,1,TRUE
+487,GiratinaOrigin Forme,Giratina,Origin Forme,Alternate form,FALSE,Ghost,Dragon,TRUE,4,TRUE,150,120,100,120,100,90,680,240,350,Balanced,Elite,1,TRUE
+488,Cresselia,Cresselia,NA,Base,TRUE,Psychic,None,FALSE,4,FALSE,120,70,120,75,130,85,600,145,370,Special,Elite,0,FALSE
+489,Phione,Phione,NA,Base,TRUE,Water,None,FALSE,4,FALSE,80,80,80,80,80,80,480,160,240,Balanced,Medium,0,FALSE
+490,Manaphy,Manaphy,NA,Base,TRUE,Water,None,FALSE,4,FALSE,100,100,100,100,100,100,600,200,300,Balanced,Elite,0,FALSE
+491,Darkrai,Darkrai,NA,Base,TRUE,Dark,None,FALSE,4,TRUE,70,90,90,135,90,125,600,225,250,Special,Elite,0,FALSE
+492,ShayminLand Forme,Shaymin,Land Forme,Alternate form,TRUE,Grass,None,FALSE,4,TRUE,100,100,100,100,100,100,600,200,300,Balanced,Elite,0,FALSE
+492,ShayminSky Forme,Shaymin,Sky Forme,Alternate form,FALSE,Grass,Flying,TRUE,4,TRUE,100,103,75,120,75,127,600,223,250,Special,Elite,0,FALSE
+493,Arceus,Arceus,NA,Base,TRUE,Normal,None,FALSE,4,TRUE,120,120,120,120,120,120,720,240,360,Balanced,Elite,0,FALSE
+494,Victini,Victini,NA,Base,TRUE,Psychic,Fire,TRUE,5,TRUE,100,100,100,100,100,100,600,200,300,Balanced,Elite,0,FALSE
+495,Snivy,Snivy,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,45,45,55,45,55,63,308,90,155,Balanced,Low,0,FALSE
+496,Servine,Servine,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,60,60,75,60,75,83,413,120,210,Balanced,Medium,0,FALSE
+497,Serperior,Serperior,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,75,75,95,75,95,113,528,150,265,Balanced,High,0,FALSE
+498,Tepig,Tepig,NA,Base,TRUE,Fire,None,FALSE,5,FALSE,65,63,45,45,45,45,308,108,155,Physical,Low,0,FALSE
+499,Pignite,Pignite,NA,Base,TRUE,Fire,Fighting,TRUE,5,FALSE,90,93,55,70,55,55,418,163,200,Physical,Medium,0,FALSE
+500,Emboar,Emboar,NA,Base,TRUE,Fire,Fighting,TRUE,5,FALSE,110,123,65,100,65,65,528,223,240,Physical,High,0,FALSE
+501,Oshawott,Oshawott,NA,Base,TRUE,Water,None,FALSE,5,FALSE,55,55,45,63,45,45,308,118,145,Special,Low,0,FALSE
+502,Dewott,Dewott,NA,Base,TRUE,Water,None,FALSE,5,FALSE,75,75,60,83,60,60,413,158,195,Special,Medium,0,FALSE
+503,Samurott,Samurott,NA,Base,TRUE,Water,None,FALSE,5,FALSE,95,100,85,108,70,70,528,208,250,Special,High,0,FALSE
+504,Patrat,Patrat,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,45,55,39,35,39,42,255,90,123,Physical,Very low,0,FALSE
+505,Watchog,Watchog,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,60,85,69,60,69,77,420,145,198,Physical,Medium,0,FALSE
+506,Lillipup,Lillipup,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,45,60,45,25,45,55,275,85,135,Physical,Very low,0,FALSE
+507,Herdier,Herdier,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,65,80,65,35,65,60,370,115,195,Physical,Low,0,FALSE
+508,Stoutland,Stoutland,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,85,110,90,45,90,80,500,155,265,Physical,High,0,FALSE
+509,Purrloin,Purrloin,NA,Base,TRUE,Dark,None,FALSE,5,FALSE,41,50,37,50,37,66,281,100,115,Balanced,Very low,0,FALSE
+510,Liepard,Liepard,NA,Base,TRUE,Dark,None,FALSE,5,FALSE,64,88,50,88,50,106,446,176,164,Balanced,Medium,0,FALSE
+511,Pansage,Pansage,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,50,53,48,53,48,64,316,106,146,Balanced,Low,0,FALSE
+512,Simisage,Simisage,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,75,98,63,98,63,101,498,196,201,Balanced,Medium,0,FALSE
+513,Pansear,Pansear,NA,Base,TRUE,Fire,None,FALSE,5,FALSE,50,53,48,53,48,64,316,106,146,Balanced,Low,0,FALSE
+514,Simisear,Simisear,NA,Base,TRUE,Fire,None,FALSE,5,FALSE,75,98,63,98,63,101,498,196,201,Balanced,Medium,0,FALSE
+515,Panpour,Panpour,NA,Base,TRUE,Water,None,FALSE,5,FALSE,50,53,48,53,48,64,316,106,146,Balanced,Low,0,FALSE
+516,Simipour,Simipour,NA,Base,TRUE,Water,None,FALSE,5,FALSE,75,98,63,98,63,101,498,196,201,Balanced,Medium,0,FALSE
+517,Munna,Munna,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,76,25,45,67,55,24,292,92,176,Special,Very low,0,FALSE
+518,Musharna,Musharna,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,116,55,85,107,95,29,487,162,296,Special,Medium,0,FALSE
+519,Pidove,Pidove,NA,Base,TRUE,Normal,Flying,TRUE,5,FALSE,50,55,50,36,30,43,264,91,130,Physical,Very low,0,FALSE
+520,Tranquill,Tranquill,NA,Base,TRUE,Normal,Flying,TRUE,5,FALSE,62,77,62,50,42,65,358,127,166,Physical,Low,0,FALSE
+521,Unfezant,Unfezant,NA,Base,TRUE,Normal,Flying,TRUE,5,FALSE,80,115,80,65,55,93,488,180,215,Physical,Medium,0,FALSE
+522,Blitzle,Blitzle,NA,Base,TRUE,Electric,None,FALSE,5,FALSE,45,60,32,50,32,76,295,110,109,Physical,Very low,0,FALSE
+523,Zebstrika,Zebstrika,NA,Base,TRUE,Electric,None,FALSE,5,FALSE,75,100,63,80,63,116,497,180,201,Physical,Medium,0,FALSE
+524,Roggenrola,Roggenrola,NA,Base,TRUE,Rock,None,FALSE,5,FALSE,55,75,85,25,25,15,280,100,165,Physical,Very low,0,FALSE
+525,Boldore,Boldore,NA,Base,TRUE,Rock,None,FALSE,5,FALSE,70,105,105,50,40,20,390,155,215,Physical,Low,0,FALSE
+526,Gigalith,Gigalith,NA,Base,TRUE,Rock,None,FALSE,5,FALSE,85,135,130,60,80,25,515,195,295,Physical,High,0,FALSE
+527,Woobat,Woobat,NA,Base,TRUE,Psychic,Flying,TRUE,5,FALSE,55,45,43,55,43,72,313,100,141,Special,Low,0,FALSE
+528,Swoobat,Swoobat,NA,Base,TRUE,Psychic,Flying,TRUE,5,FALSE,67,57,55,77,55,114,425,134,177,Special,Medium,0,FALSE
+529,Drilbur,Drilbur,NA,Base,TRUE,Ground,None,FALSE,5,FALSE,60,85,40,30,45,68,328,115,145,Physical,Low,0,FALSE
+530,Excadrill,Excadrill,NA,Base,TRUE,Ground,Steel,TRUE,5,FALSE,110,135,60,50,65,88,508,185,235,Physical,High,0,FALSE
+531,Audino,Audino,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,103,60,86,60,86,50,445,120,275,Balanced,Medium,0,FALSE
+531,AudinoMega Audino,Audino,Mega Audino,Mega,FALSE,Normal,Fairy,TRUE,5,FALSE,103,60,126,80,126,50,545,140,355,Special,High,0,FALSE
+532,Timburr,Timburr,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,75,80,55,25,35,35,305,105,165,Physical,Low,0,FALSE
+533,Gurdurr,Gurdurr,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,85,105,85,40,50,40,405,145,220,Physical,Medium,0,FALSE
+534,Conkeldurr,Conkeldurr,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,105,140,95,55,65,45,505,195,265,Physical,High,0,FALSE
+535,Tympole,Tympole,NA,Base,TRUE,Water,None,FALSE,5,FALSE,50,50,40,50,40,64,294,100,130,Balanced,Very low,0,FALSE
+536,Palpitoad,Palpitoad,NA,Base,TRUE,Water,Ground,TRUE,5,FALSE,75,65,55,65,55,69,384,130,185,Balanced,Low,0,FALSE
+537,Seismitoad,Seismitoad,NA,Base,TRUE,Water,Ground,TRUE,5,FALSE,105,95,75,85,75,74,509,180,255,Physical,High,0,FALSE
+538,Throh,Throh,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,120,100,85,30,85,45,465,130,290,Physical,Medium,0,FALSE
+539,Sawk,Sawk,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,75,125,75,30,75,85,465,155,225,Physical,Medium,0,FALSE
+540,Sewaddle,Sewaddle,NA,Base,TRUE,Bug,Grass,TRUE,5,FALSE,45,53,70,40,60,42,310,93,175,Physical,Low,0,FALSE
+541,Swadloon,Swadloon,NA,Base,TRUE,Bug,Grass,TRUE,5,FALSE,55,63,90,50,80,42,380,113,225,Physical,Low,0,FALSE
+542,Leavanny,Leavanny,NA,Base,TRUE,Bug,Grass,TRUE,5,FALSE,75,103,80,70,80,92,500,173,235,Physical,High,0,FALSE
+543,Venipede,Venipede,NA,Base,TRUE,Bug,Poison,TRUE,5,FALSE,30,45,59,30,39,57,260,75,128,Physical,Very low,0,FALSE
+544,Whirlipede,Whirlipede,NA,Base,TRUE,Bug,Poison,TRUE,5,FALSE,40,55,99,40,79,47,360,95,218,Physical,Low,0,FALSE
+545,Scolipede,Scolipede,NA,Base,TRUE,Bug,Poison,TRUE,5,FALSE,60,100,89,55,69,112,485,155,218,Physical,Medium,0,FALSE
+546,Cottonee,Cottonee,NA,Base,TRUE,Grass,Fairy,TRUE,5,FALSE,40,27,60,37,50,66,280,64,150,Special,Very low,0,FALSE
+547,Whimsicott,Whimsicott,NA,Base,TRUE,Grass,Fairy,TRUE,5,FALSE,60,67,85,77,75,116,480,144,220,Special,Medium,0,FALSE
+548,Petilil,Petilil,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,45,35,50,70,50,30,280,105,145,Special,Very low,0,FALSE
+549,Lilligant,Lilligant,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,70,60,75,110,75,90,480,170,220,Special,Medium,0,FALSE
+550,Basculin,Basculin,NA,Base,TRUE,Water,None,FALSE,5,FALSE,70,92,65,80,55,98,460,172,190,Physical,Medium,0,FALSE
+551,Sandile,Sandile,NA,Base,TRUE,Ground,Dark,TRUE,5,FALSE,50,72,35,35,35,65,292,107,120,Physical,Very low,0,FALSE
+552,Krokorok,Krokorok,NA,Base,TRUE,Ground,Dark,TRUE,5,FALSE,60,82,45,45,45,74,351,127,150,Physical,Low,0,FALSE
+553,Krookodile,Krookodile,NA,Base,TRUE,Ground,Dark,TRUE,5,FALSE,95,117,80,65,70,92,519,182,245,Physical,High,0,FALSE
+554,Darumaka,Darumaka,NA,Base,TRUE,Fire,None,FALSE,5,FALSE,70,90,45,15,45,50,315,105,160,Physical,Low,0,FALSE
+555,DarmanitanStandard Mode,Darmanitan,Standard Mode,Alternate form,TRUE,Fire,None,FALSE,5,FALSE,105,140,55,30,55,95,480,170,215,Physical,Medium,0,FALSE
+555,DarmanitanZen Mode,Darmanitan,Zen Mode,Alternate form,FALSE,Fire,Psychic,TRUE,5,FALSE,105,30,105,140,105,55,540,170,315,Special,High,0,FALSE
+556,Maractus,Maractus,NA,Base,TRUE,Grass,None,FALSE,5,FALSE,75,86,67,106,67,60,461,192,209,Special,Medium,0,FALSE
+557,Dwebble,Dwebble,NA,Base,TRUE,Bug,Rock,TRUE,5,FALSE,50,65,85,35,35,55,325,100,170,Physical,Low,0,FALSE
+558,Crustle,Crustle,NA,Base,TRUE,Bug,Rock,TRUE,5,FALSE,70,95,125,65,75,45,475,160,270,Physical,Medium,0,FALSE
+559,Scraggy,Scraggy,NA,Base,TRUE,Dark,Fighting,TRUE,5,FALSE,50,75,70,35,70,48,348,110,190,Physical,Low,0,FALSE
+560,Scrafty,Scrafty,NA,Base,TRUE,Dark,Fighting,TRUE,5,FALSE,65,90,115,45,115,58,488,135,295,Physical,Medium,0,FALSE
+561,Sigilyph,Sigilyph,NA,Base,TRUE,Psychic,Flying,TRUE,5,FALSE,72,58,80,103,80,97,490,161,232,Special,Medium,0,FALSE
+562,Yamask,Yamask,NA,Base,TRUE,Ghost,None,FALSE,5,FALSE,38,30,85,55,65,30,303,85,188,Special,Low,0,FALSE
+563,Cofagrigus,Cofagrigus,NA,Base,TRUE,Ghost,None,FALSE,5,FALSE,58,50,145,95,105,30,483,145,308,Special,Medium,0,FALSE
+564,Tirtouga,Tirtouga,NA,Base,TRUE,Water,Rock,TRUE,5,FALSE,54,78,103,53,45,22,355,131,202,Physical,Low,0,FALSE
+565,Carracosta,Carracosta,NA,Base,TRUE,Water,Rock,TRUE,5,FALSE,74,108,133,83,65,32,495,191,272,Physical,Medium,0,FALSE
+566,Archen,Archen,NA,Base,TRUE,Rock,Flying,TRUE,5,FALSE,55,112,45,74,45,70,401,186,145,Physical,Medium,0,FALSE
+567,Archeops,Archeops,NA,Base,TRUE,Rock,Flying,TRUE,5,FALSE,75,140,65,112,65,110,567,252,205,Physical,High,0,FALSE
+568,Trubbish,Trubbish,NA,Base,TRUE,Poison,None,FALSE,5,FALSE,50,50,62,40,62,65,329,90,174,Physical,Low,0,FALSE
+569,Garbodor,Garbodor,NA,Base,TRUE,Poison,None,FALSE,5,FALSE,80,95,82,60,82,75,474,155,244,Physical,Medium,0,FALSE
+570,Zorua,Zorua,NA,Base,TRUE,Dark,None,FALSE,5,FALSE,40,65,40,80,40,65,330,145,120,Special,Low,0,FALSE
+571,Zoroark,Zoroark,NA,Base,TRUE,Dark,None,FALSE,5,FALSE,60,105,60,120,60,105,510,225,180,Special,High,0,FALSE
+572,Minccino,Minccino,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,55,50,40,40,40,75,300,90,135,Physical,Low,0,FALSE
+573,Cinccino,Cinccino,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,75,95,60,65,60,115,470,160,195,Physical,Medium,0,FALSE
+574,Gothita,Gothita,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,45,30,50,55,65,45,290,85,160,Special,Very low,0,FALSE
+575,Gothorita,Gothorita,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,60,45,70,75,85,55,390,120,215,Special,Low,0,FALSE
+576,Gothitelle,Gothitelle,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,70,55,95,95,110,65,490,150,275,Special,Medium,0,FALSE
+577,Solosis,Solosis,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,45,30,40,105,50,20,290,135,135,Special,Very low,0,FALSE
+578,Duosion,Duosion,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,65,40,50,125,60,30,370,165,175,Special,Low,0,FALSE
+579,Reuniclus,Reuniclus,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,110,65,75,125,85,30,490,190,270,Special,Medium,0,FALSE
+580,Ducklett,Ducklett,NA,Base,TRUE,Water,Flying,TRUE,5,FALSE,62,44,50,44,50,55,305,88,162,Balanced,Low,0,FALSE
+581,Swanna,Swanna,NA,Base,TRUE,Water,Flying,TRUE,5,FALSE,75,87,63,87,63,98,473,174,201,Balanced,Medium,0,FALSE
+582,Vanillite,Vanillite,NA,Base,TRUE,Ice,None,FALSE,5,FALSE,36,50,50,65,60,44,305,115,146,Special,Low,0,FALSE
+583,Vanillish,Vanillish,NA,Base,TRUE,Ice,None,FALSE,5,FALSE,51,65,65,80,75,59,395,145,191,Special,Low,0,FALSE
+584,Vanilluxe,Vanilluxe,NA,Base,TRUE,Ice,None,FALSE,5,FALSE,71,95,85,110,95,79,535,205,251,Special,High,0,FALSE
+585,Deerling,Deerling,NA,Base,TRUE,Normal,Grass,TRUE,5,FALSE,60,60,50,40,50,75,335,100,160,Physical,Low,0,FALSE
+586,Sawsbuck,Sawsbuck,NA,Base,TRUE,Normal,Grass,TRUE,5,FALSE,80,100,70,60,70,95,475,160,220,Physical,Medium,0,FALSE
+587,Emolga,Emolga,NA,Base,TRUE,Electric,Flying,TRUE,5,FALSE,55,75,60,75,60,103,428,150,175,Balanced,Medium,0,FALSE
+588,Karrablast,Karrablast,NA,Base,TRUE,Bug,None,FALSE,5,FALSE,50,75,45,40,45,60,315,115,140,Physical,Low,0,FALSE
+589,Escavalier,Escavalier,NA,Base,TRUE,Bug,Steel,TRUE,5,FALSE,70,135,105,60,105,20,495,195,280,Physical,Medium,0,FALSE
+590,Foongus,Foongus,NA,Base,TRUE,Grass,Poison,TRUE,5,FALSE,69,55,45,55,55,15,294,110,169,Balanced,Very low,0,FALSE
+591,Amoonguss,Amoonguss,NA,Base,TRUE,Grass,Poison,TRUE,5,FALSE,114,85,70,85,80,30,464,170,264,Balanced,Medium,0,FALSE
+592,Frillish,Frillish,NA,Base,TRUE,Water,Ghost,TRUE,5,FALSE,55,40,50,65,85,40,335,105,190,Special,Low,0,FALSE
+593,Jellicent,Jellicent,NA,Base,TRUE,Water,Ghost,TRUE,5,FALSE,100,60,70,85,105,60,480,145,275,Special,Medium,0,FALSE
+594,Alomomola,Alomomola,NA,Base,TRUE,Water,None,FALSE,5,FALSE,165,75,80,40,45,65,470,115,290,Physical,Medium,1,TRUE
+595,Joltik,Joltik,NA,Base,TRUE,Bug,Electric,TRUE,5,FALSE,50,47,50,57,50,65,319,104,150,Special,Low,0,FALSE
+596,Galvantula,Galvantula,NA,Base,TRUE,Bug,Electric,TRUE,5,FALSE,70,77,60,97,60,108,472,174,190,Special,Medium,0,FALSE
+597,Ferroseed,Ferroseed,NA,Base,TRUE,Grass,Steel,TRUE,5,FALSE,44,50,91,24,86,10,305,74,221,Physical,Low,0,FALSE
+598,Ferrothorn,Ferrothorn,NA,Base,TRUE,Grass,Steel,TRUE,5,FALSE,74,94,131,54,116,20,489,148,321,Physical,Medium,0,FALSE
+599,Klink,Klink,NA,Base,TRUE,Steel,None,FALSE,5,FALSE,40,55,70,45,60,30,300,100,170,Physical,Low,0,FALSE
+600,Klang,Klang,NA,Base,TRUE,Steel,None,FALSE,5,FALSE,60,80,95,70,85,50,440,150,240,Physical,Medium,0,FALSE
+601,Klinklang,Klinklang,NA,Base,TRUE,Steel,None,FALSE,5,FALSE,60,100,115,70,85,90,520,170,260,Physical,High,0,FALSE
+602,Tynamo,Tynamo,NA,Base,TRUE,Electric,None,FALSE,5,FALSE,35,55,40,45,40,60,275,100,115,Physical,Very low,0,FALSE
+603,Eelektrik,Eelektrik,NA,Base,TRUE,Electric,None,FALSE,5,FALSE,65,85,70,75,70,40,405,160,205,Physical,Medium,0,FALSE
+604,Eelektross,Eelektross,NA,Base,TRUE,Electric,None,FALSE,5,FALSE,85,115,80,105,80,50,515,220,245,Physical,High,0,FALSE
+605,Elgyem,Elgyem,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,55,55,55,85,55,30,335,140,165,Special,Low,0,FALSE
+606,Beheeyem,Beheeyem,NA,Base,TRUE,Psychic,None,FALSE,5,FALSE,75,75,75,125,95,40,485,200,245,Special,Medium,0,FALSE
+607,Litwick,Litwick,NA,Base,TRUE,Ghost,Fire,TRUE,5,FALSE,50,30,55,65,55,20,275,95,160,Special,Very low,0,FALSE
+608,Lampent,Lampent,NA,Base,TRUE,Ghost,Fire,TRUE,5,FALSE,60,40,60,95,60,55,370,135,180,Special,Low,0,FALSE
+609,Chandelure,Chandelure,NA,Base,TRUE,Ghost,Fire,TRUE,5,FALSE,60,55,90,145,90,80,520,200,240,Special,High,0,FALSE
+610,Axew,Axew,NA,Base,TRUE,Dragon,None,FALSE,5,FALSE,46,87,60,30,40,57,320,117,146,Physical,Low,0,FALSE
+611,Fraxure,Fraxure,NA,Base,TRUE,Dragon,None,FALSE,5,FALSE,66,117,70,40,50,67,410,157,186,Physical,Medium,0,FALSE
+612,Haxorus,Haxorus,NA,Base,TRUE,Dragon,None,FALSE,5,FALSE,76,147,90,60,70,97,540,207,236,Physical,High,0,FALSE
+613,Cubchoo,Cubchoo,NA,Base,TRUE,Ice,None,FALSE,5,FALSE,55,70,40,60,40,40,305,130,135,Physical,Low,0,FALSE
+614,Beartic,Beartic,NA,Base,TRUE,Ice,None,FALSE,5,FALSE,95,110,80,70,80,50,485,180,255,Physical,Medium,0,FALSE
+615,Cryogonal,Cryogonal,NA,Base,TRUE,Ice,None,FALSE,5,FALSE,70,50,30,95,135,105,485,145,235,Special,Medium,0,FALSE
+616,Shelmet,Shelmet,NA,Base,TRUE,Bug,None,FALSE,5,FALSE,50,40,85,40,65,25,305,80,200,Balanced,Low,0,FALSE
+617,Accelgor,Accelgor,NA,Base,TRUE,Bug,None,FALSE,5,FALSE,80,70,40,100,60,145,495,170,180,Special,Medium,0,FALSE
+618,Stunfisk,Stunfisk,NA,Base,TRUE,Ground,Electric,TRUE,5,FALSE,109,66,84,81,99,32,471,147,292,Special,Medium,0,FALSE
+619,Mienfoo,Mienfoo,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,45,85,50,55,50,65,350,140,145,Physical,Low,0,FALSE
+620,Mienshao,Mienshao,NA,Base,TRUE,Fighting,None,FALSE,5,FALSE,65,125,60,95,60,105,510,220,185,Physical,High,0,FALSE
+621,Druddigon,Druddigon,NA,Base,TRUE,Dragon,None,FALSE,5,FALSE,77,120,90,60,90,48,485,180,257,Physical,Medium,0,FALSE
+622,Golett,Golett,NA,Base,TRUE,Ground,Ghost,TRUE,5,FALSE,59,74,50,35,50,35,303,109,159,Physical,Low,0,FALSE
+623,Golurk,Golurk,NA,Base,TRUE,Ground,Ghost,TRUE,5,FALSE,89,124,80,55,80,55,483,179,249,Physical,Medium,0,FALSE
+624,Pawniard,Pawniard,NA,Base,TRUE,Dark,Steel,TRUE,5,FALSE,45,85,70,40,40,60,340,125,155,Physical,Low,0,FALSE
+625,Bisharp,Bisharp,NA,Base,TRUE,Dark,Steel,TRUE,5,FALSE,65,125,100,60,70,70,490,185,235,Physical,Medium,0,FALSE
+626,Bouffalant,Bouffalant,NA,Base,TRUE,Normal,None,FALSE,5,FALSE,95,110,95,40,95,55,490,150,285,Physical,Medium,0,FALSE
+627,Rufflet,Rufflet,NA,Base,TRUE,Normal,Flying,TRUE,5,FALSE,70,83,50,37,50,60,350,120,170,Physical,Low,0,FALSE
+628,Braviary,Braviary,NA,Base,TRUE,Normal,Flying,TRUE,5,FALSE,100,123,75,57,75,80,510,180,250,Physical,High,0,FALSE
+629,Vullaby,Vullaby,NA,Base,TRUE,Dark,Flying,TRUE,5,FALSE,70,55,75,45,65,60,370,100,210,Physical,Low,0,FALSE
+630,Mandibuzz,Mandibuzz,NA,Base,TRUE,Dark,Flying,TRUE,5,FALSE,110,65,105,55,95,80,510,120,310,Physical,High,0,FALSE
+631,Heatmor,Heatmor,NA,Base,TRUE,Fire,None,FALSE,5,FALSE,85,97,66,105,66,65,484,202,217,Special,Medium,0,FALSE
+632,Durant,Durant,NA,Base,TRUE,Bug,Steel,TRUE,5,FALSE,58,109,112,48,48,109,484,157,218,Physical,Medium,0,FALSE
+633,Deino,Deino,NA,Base,TRUE,Dark,Dragon,TRUE,5,FALSE,52,65,50,45,50,38,300,110,152,Physical,Low,0,FALSE
+634,Zweilous,Zweilous,NA,Base,TRUE,Dark,Dragon,TRUE,5,FALSE,72,85,70,65,70,58,420,150,212,Physical,Medium,0,FALSE
+635,Hydreigon,Hydreigon,NA,Base,TRUE,Dark,Dragon,TRUE,5,FALSE,92,105,90,125,90,98,600,230,272,Special,Elite,0,FALSE
+636,Larvesta,Larvesta,NA,Base,TRUE,Bug,Fire,TRUE,5,FALSE,55,85,55,50,55,60,360,135,165,Physical,Low,0,FALSE
+637,Volcarona,Volcarona,NA,Base,TRUE,Bug,Fire,TRUE,5,FALSE,85,60,65,135,105,100,550,195,255,Special,High,0,FALSE
+638,Cobalion,Cobalion,NA,Base,TRUE,Steel,Fighting,TRUE,5,TRUE,91,90,129,90,72,108,580,180,292,Balanced,High,0,FALSE
+639,Terrakion,Terrakion,NA,Base,TRUE,Rock,Fighting,TRUE,5,TRUE,91,129,90,72,90,108,580,201,271,Physical,High,0,FALSE
+640,Virizion,Virizion,NA,Base,TRUE,Grass,Fighting,TRUE,5,TRUE,91,90,72,90,129,108,580,180,292,Balanced,High,0,FALSE
+641,TornadusIncarnate Forme,Tornadus,Incarnate Forme,Alternate form,TRUE,Flying,None,FALSE,5,TRUE,79,115,70,125,80,111,580,240,229,Special,High,0,FALSE
+641,TornadusTherian Forme,Tornadus,Therian Forme,Alternate form,FALSE,Flying,None,FALSE,5,TRUE,79,100,80,110,90,121,580,210,249,Special,High,0,FALSE
+642,ThundurusIncarnate Forme,Thundurus,Incarnate Forme,Alternate form,TRUE,Electric,Flying,TRUE,5,TRUE,79,115,70,125,80,111,580,240,229,Special,High,0,FALSE
+642,ThundurusTherian Forme,Thundurus,Therian Forme,Alternate form,FALSE,Electric,Flying,TRUE,5,TRUE,79,105,70,145,80,101,580,250,229,Special,High,0,FALSE
+643,Reshiram,Reshiram,NA,Base,TRUE,Dragon,Fire,TRUE,5,TRUE,100,120,100,150,120,90,680,270,320,Special,Elite,0,FALSE
+644,Zekrom,Zekrom,NA,Base,TRUE,Dragon,Electric,TRUE,5,TRUE,100,150,120,120,100,90,680,270,320,Physical,Elite,0,FALSE
+645,LandorusIncarnate Forme,Landorus,Incarnate Forme,Alternate form,TRUE,Ground,Flying,TRUE,5,TRUE,89,125,90,115,80,101,600,240,259,Physical,Elite,0,FALSE
+645,LandorusTherian Forme,Landorus,Therian Forme,Alternate form,FALSE,Ground,Flying,TRUE,5,TRUE,89,145,90,105,80,91,600,250,259,Physical,Elite,0,FALSE
+646,Kyurem,Kyurem,NA,Base,TRUE,Dragon,Ice,TRUE,5,TRUE,125,130,90,130,90,95,660,260,305,Balanced,Elite,0,FALSE
+646,KyuremBlack Kyurem,Kyurem,Black Kyurem,Alternate form,FALSE,Dragon,Ice,TRUE,5,TRUE,125,170,100,120,90,95,700,290,315,Physical,Elite,1,TRUE
+646,KyuremWhite Kyurem,Kyurem,White Kyurem,Alternate form,FALSE,Dragon,Ice,TRUE,5,TRUE,125,120,90,170,100,95,700,290,315,Special,Elite,1,TRUE
+647,KeldeoOrdinary Forme,Keldeo,Ordinary Forme,Alternate form,TRUE,Water,Fighting,TRUE,5,FALSE,91,72,90,129,90,108,580,201,271,Special,High,0,FALSE
+647,KeldeoResolute Forme,Keldeo,Resolute Forme,Alternate form,FALSE,Water,Fighting,TRUE,5,FALSE,91,72,90,129,90,108,580,201,271,Special,High,0,FALSE
+648,MeloettaAria Forme,Meloetta,Aria Forme,Alternate form,TRUE,Normal,Psychic,TRUE,5,FALSE,100,77,77,128,128,90,600,205,305,Special,Elite,0,FALSE
+648,MeloettaPirouette Forme,Meloetta,Pirouette Forme,Alternate form,FALSE,Normal,Fighting,TRUE,5,FALSE,100,128,90,77,77,128,600,205,267,Physical,Elite,0,FALSE
+649,Genesect,Genesect,NA,Base,TRUE,Bug,Steel,TRUE,5,FALSE,71,120,95,120,95,99,600,240,261,Balanced,Elite,0,FALSE
+650,Chespin,Chespin,NA,Base,TRUE,Grass,None,FALSE,6,FALSE,56,61,65,48,45,38,313,109,166,Physical,Low,0,FALSE
+651,Quilladin,Quilladin,NA,Base,TRUE,Grass,None,FALSE,6,FALSE,61,78,95,56,58,57,405,134,214,Physical,Medium,0,FALSE
+652,Chesnaught,Chesnaught,NA,Base,TRUE,Grass,Fighting,TRUE,6,FALSE,88,107,122,74,75,64,530,181,285,Physical,High,0,FALSE
+653,Fennekin,Fennekin,NA,Base,TRUE,Fire,None,FALSE,6,FALSE,40,45,40,62,60,60,307,107,140,Special,Low,0,FALSE
+654,Braixen,Braixen,NA,Base,TRUE,Fire,None,FALSE,6,FALSE,59,59,58,90,70,73,409,149,187,Special,Medium,0,FALSE
+655,Delphox,Delphox,NA,Base,TRUE,Fire,Psychic,TRUE,6,FALSE,75,69,72,114,100,104,534,183,247,Special,High,0,FALSE
+656,Froakie,Froakie,NA,Base,TRUE,Water,None,FALSE,6,FALSE,41,56,40,62,44,71,314,118,125,Special,Low,0,FALSE
+657,Frogadier,Frogadier,NA,Base,TRUE,Water,None,FALSE,6,FALSE,54,63,52,83,56,97,405,146,162,Special,Medium,0,FALSE
+658,Greninja,Greninja,NA,Base,TRUE,Water,Dark,TRUE,6,FALSE,72,95,67,103,71,122,530,198,210,Special,High,0,FALSE
+659,Bunnelby,Bunnelby,NA,Base,TRUE,Normal,None,FALSE,6,FALSE,38,36,38,32,36,57,237,68,112,Physical,Very low,0,FALSE
+660,Diggersby,Diggersby,NA,Base,TRUE,Normal,Ground,TRUE,6,FALSE,85,56,77,50,77,78,423,106,239,Physical,Medium,0,FALSE
+661,Fletchling,Fletchling,NA,Base,TRUE,Normal,Flying,TRUE,6,FALSE,45,50,43,40,38,62,278,90,126,Physical,Very low,0,FALSE
+662,Fletchinder,Fletchinder,NA,Base,TRUE,Fire,Flying,TRUE,6,FALSE,62,73,55,56,52,84,382,129,169,Physical,Low,0,FALSE
+663,Talonflame,Talonflame,NA,Base,TRUE,Fire,Flying,TRUE,6,FALSE,78,81,71,74,69,126,499,155,218,Physical,Medium,0,FALSE
+664,Scatterbug,Scatterbug,NA,Base,TRUE,Bug,None,FALSE,6,FALSE,38,35,40,27,25,35,200,62,103,Physical,Very low,0,FALSE
+665,Spewpa,Spewpa,NA,Base,TRUE,Bug,None,FALSE,6,FALSE,45,22,60,27,30,29,213,49,135,Special,Very low,0,FALSE
+666,Vivillon,Vivillon,NA,Base,TRUE,Bug,Flying,TRUE,6,FALSE,80,52,50,90,50,89,411,142,180,Special,Medium,0,FALSE
+667,Litleo,Litleo,NA,Base,TRUE,Fire,Normal,TRUE,6,FALSE,62,50,58,73,54,72,369,123,174,Special,Low,0,FALSE
+668,Pyroar,Pyroar,NA,Base,TRUE,Fire,Normal,TRUE,6,FALSE,86,68,72,109,66,106,507,177,224,Special,High,0,FALSE
+669,Flabébé,Flabébé,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,44,38,39,61,79,42,303,99,162,Special,Low,0,FALSE
+670,Floette,Floette,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,54,45,47,75,98,52,371,120,199,Special,Low,0,FALSE
+671,Florges,Florges,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,78,65,68,112,154,75,552,177,300,Special,High,1,TRUE
+672,Skiddo,Skiddo,NA,Base,TRUE,Grass,None,FALSE,6,FALSE,66,65,48,62,57,52,350,127,171,Physical,Low,0,FALSE
+673,Gogoat,Gogoat,NA,Base,TRUE,Grass,None,FALSE,6,FALSE,123,100,62,97,81,68,531,197,266,Physical,High,0,FALSE
+674,Pancham,Pancham,NA,Base,TRUE,Fighting,None,FALSE,6,FALSE,67,82,62,46,48,43,348,128,177,Physical,Low,0,FALSE
+675,Pangoro,Pangoro,NA,Base,TRUE,Fighting,Dark,TRUE,6,FALSE,95,124,78,69,71,58,495,193,244,Physical,Medium,0,FALSE
+676,Furfrou,Furfrou,NA,Base,TRUE,Normal,None,FALSE,6,FALSE,75,80,60,65,90,102,472,145,225,Physical,Medium,0,FALSE
+677,Espurr,Espurr,NA,Base,TRUE,Psychic,None,FALSE,6,FALSE,62,48,54,63,60,68,355,111,176,Special,Low,0,FALSE
+678,MeowsticMale,Meowstic,Male,Alternate form,TRUE,Psychic,None,FALSE,6,FALSE,74,48,76,83,81,104,466,131,231,Special,Medium,0,FALSE
+678,MeowsticFemale,Meowstic,Female,Alternate form,FALSE,Psychic,None,FALSE,6,FALSE,74,48,76,83,81,104,466,131,231,Special,Medium,0,FALSE
+679,Honedge,Honedge,NA,Base,TRUE,Steel,Ghost,TRUE,6,FALSE,45,80,100,35,37,28,325,115,182,Physical,Low,0,FALSE
+680,Doublade,Doublade,NA,Base,TRUE,Steel,Ghost,TRUE,6,FALSE,59,110,150,45,49,35,448,155,258,Physical,Medium,0,FALSE
+681,AegislashBlade Forme,Aegislash,Blade Forme,Alternate form,TRUE,Steel,Ghost,TRUE,6,FALSE,60,150,50,150,50,60,520,300,160,Balanced,High,0,FALSE
+681,AegislashShield Forme,Aegislash,Shield Forme,Alternate form,FALSE,Steel,Ghost,TRUE,6,FALSE,60,50,150,50,150,60,520,100,360,Balanced,High,0,FALSE
+682,Spritzee,Spritzee,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,78,52,60,63,65,23,341,115,203,Special,Low,0,FALSE
+683,Aromatisse,Aromatisse,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,101,72,72,99,89,29,462,171,262,Special,Medium,0,FALSE
+684,Swirlix,Swirlix,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,62,48,66,59,57,49,341,107,185,Special,Low,0,FALSE
+685,Slurpuff,Slurpuff,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,82,80,86,85,75,72,480,165,243,Special,Medium,0,FALSE
+686,Inkay,Inkay,NA,Base,TRUE,Dark,Psychic,TRUE,6,FALSE,53,54,53,37,46,45,288,91,152,Physical,Very low,0,FALSE
+687,Malamar,Malamar,NA,Base,TRUE,Dark,Psychic,TRUE,6,FALSE,86,92,88,68,75,73,482,160,249,Physical,Medium,0,FALSE
+688,Binacle,Binacle,NA,Base,TRUE,Rock,Water,TRUE,6,FALSE,42,52,67,39,56,50,306,91,165,Physical,Low,0,FALSE
+689,Barbaracle,Barbaracle,NA,Base,TRUE,Rock,Water,TRUE,6,FALSE,72,105,115,54,86,68,500,159,273,Physical,High,0,FALSE
+690,Skrelp,Skrelp,NA,Base,TRUE,Poison,Water,TRUE,6,FALSE,50,60,60,60,60,30,320,120,170,Balanced,Low,0,FALSE
+691,Dragalge,Dragalge,NA,Base,TRUE,Poison,Dragon,TRUE,6,FALSE,65,75,90,97,123,44,494,172,278,Special,Medium,0,FALSE
+692,Clauncher,Clauncher,NA,Base,TRUE,Water,None,FALSE,6,FALSE,50,53,62,58,63,44,330,111,175,Special,Low,0,FALSE
+693,Clawitzer,Clawitzer,NA,Base,TRUE,Water,None,FALSE,6,FALSE,71,73,88,120,89,59,500,193,248,Special,High,0,FALSE
+694,Helioptile,Helioptile,NA,Base,TRUE,Electric,Normal,TRUE,6,FALSE,44,38,33,61,43,70,289,99,120,Special,Very low,0,FALSE
+695,Heliolisk,Heliolisk,NA,Base,TRUE,Electric,Normal,TRUE,6,FALSE,62,55,52,109,94,109,481,164,208,Special,Medium,0,FALSE
+696,Tyrunt,Tyrunt,NA,Base,TRUE,Rock,Dragon,TRUE,6,FALSE,58,89,77,45,45,48,362,134,180,Physical,Low,0,FALSE
+697,Tyrantrum,Tyrantrum,NA,Base,TRUE,Rock,Dragon,TRUE,6,FALSE,82,121,119,69,59,71,521,190,260,Physical,High,0,FALSE
+698,Amaura,Amaura,NA,Base,TRUE,Rock,Ice,TRUE,6,FALSE,77,59,50,67,63,46,362,126,190,Special,Low,0,FALSE
+699,Aurorus,Aurorus,NA,Base,TRUE,Rock,Ice,TRUE,6,FALSE,123,77,72,99,92,58,521,176,287,Special,High,0,FALSE
+700,Sylveon,Sylveon,NA,Base,TRUE,Fairy,None,FALSE,6,FALSE,95,65,65,110,130,60,525,175,290,Special,High,0,FALSE
+701,Hawlucha,Hawlucha,NA,Base,TRUE,Fighting,Flying,TRUE,6,FALSE,78,92,75,74,63,118,500,166,216,Physical,High,0,FALSE
+702,Dedenne,Dedenne,NA,Base,TRUE,Electric,Fairy,TRUE,6,FALSE,67,58,57,81,67,101,431,139,191,Special,Medium,0,FALSE
+703,Carbink,Carbink,NA,Base,TRUE,Rock,Fairy,TRUE,6,FALSE,50,50,150,50,150,50,500,100,350,Balanced,High,0,FALSE
+704,Goomy,Goomy,NA,Base,TRUE,Dragon,None,FALSE,6,FALSE,45,50,35,55,75,40,300,105,155,Special,Low,0,FALSE
+705,Sliggoo,Sliggoo,NA,Base,TRUE,Dragon,None,FALSE,6,FALSE,68,75,53,83,113,60,452,158,234,Special,Medium,0,FALSE
+706,Goodra,Goodra,NA,Base,TRUE,Dragon,None,FALSE,6,FALSE,90,100,70,110,150,80,600,210,310,Special,Elite,0,FALSE
+707,Klefki,Klefki,NA,Base,TRUE,Steel,Fairy,TRUE,6,FALSE,57,80,91,80,87,75,470,160,235,Balanced,Medium,0,FALSE
+708,Phantump,Phantump,NA,Base,TRUE,Ghost,Grass,TRUE,6,FALSE,43,70,48,50,60,38,309,120,151,Physical,Low,0,FALSE
+709,Trevenant,Trevenant,NA,Base,TRUE,Ghost,Grass,TRUE,6,FALSE,85,110,76,65,82,56,474,175,243,Physical,Medium,0,FALSE
+710,PumpkabooAverage Size,Pumpkaboo,Average Size,Alternate form,TRUE,Ghost,Grass,TRUE,6,FALSE,49,66,70,44,55,51,335,110,174,Physical,Low,0,FALSE
+710,PumpkabooSmall Size,Pumpkaboo,Small Size,Alternate form,FALSE,Ghost,Grass,TRUE,6,FALSE,44,66,70,44,55,56,335,110,169,Physical,Low,0,FALSE
+710,PumpkabooLarge Size,Pumpkaboo,Large Size,Alternate form,FALSE,Ghost,Grass,TRUE,6,FALSE,54,66,70,44,55,46,335,110,179,Physical,Low,0,FALSE
+710,PumpkabooSuper Size,Pumpkaboo,Super Size,Alternate form,FALSE,Ghost,Grass,TRUE,6,FALSE,59,66,70,44,55,41,335,110,184,Physical,Low,0,FALSE
+711,GourgeistAverage Size,Gourgeist,Average Size,Alternate form,TRUE,Ghost,Grass,TRUE,6,FALSE,65,90,122,58,75,84,494,148,262,Physical,Medium,0,FALSE
+711,GourgeistSmall Size,Gourgeist,Small Size,Alternate form,FALSE,Ghost,Grass,TRUE,6,FALSE,55,85,122,58,75,99,494,143,252,Physical,Medium,0,FALSE
+711,GourgeistLarge Size,Gourgeist,Large Size,Alternate form,FALSE,Ghost,Grass,TRUE,6,FALSE,75,95,122,58,75,69,494,153,272,Physical,Medium,0,FALSE
+711,GourgeistSuper Size,Gourgeist,Super Size,Alternate form,FALSE,Ghost,Grass,TRUE,6,FALSE,85,100,122,58,75,54,494,158,282,Physical,Medium,0,FALSE
+712,Bergmite,Bergmite,NA,Base,TRUE,Ice,None,FALSE,6,FALSE,55,69,85,32,35,28,304,101,175,Physical,Low,0,FALSE
+713,Avalugg,Avalugg,NA,Base,TRUE,Ice,None,FALSE,6,FALSE,95,117,184,44,46,28,514,161,325,Physical,High,1,TRUE
+714,Noibat,Noibat,NA,Base,TRUE,Flying,Dragon,TRUE,6,FALSE,40,30,35,45,40,55,245,75,115,Special,Very low,0,FALSE
+715,Noivern,Noivern,NA,Base,TRUE,Flying,Dragon,TRUE,6,FALSE,85,70,80,97,80,123,535,167,245,Special,High,0,FALSE
+716,Xerneas,Xerneas,NA,Base,TRUE,Fairy,None,FALSE,6,TRUE,126,131,95,131,98,99,680,262,319,Balanced,Elite,1,TRUE
+717,Yveltal,Yveltal,NA,Base,TRUE,Dark,Flying,TRUE,6,TRUE,126,131,95,131,98,99,680,262,319,Balanced,Elite,1,TRUE
+718,Zygarde50% Forme,Zygarde50% Forme,NA,Base,TRUE,Dragon,Ground,TRUE,6,TRUE,108,100,121,81,95,95,600,181,324,Physical,Elite,0,FALSE
+719,Diancie,Diancie,NA,Base,TRUE,Rock,Fairy,TRUE,6,TRUE,50,100,150,100,150,50,600,200,350,Balanced,Elite,0,FALSE
+719,DiancieMega Diancie,Diancie,Mega Diancie,Mega,FALSE,Rock,Fairy,TRUE,6,TRUE,50,160,110,160,110,110,700,320,270,Balanced,Elite,0,FALSE
+720,HoopaHoopa Confined,Hoopa,Hoopa Confined,Alternate form,TRUE,Psychic,Ghost,TRUE,6,TRUE,80,110,60,150,130,70,600,260,270,Special,Elite,0,FALSE
+720,HoopaHoopa Unbound,Hoopa,Hoopa Unbound,Alternate form,FALSE,Psychic,Dark,TRUE,6,TRUE,80,160,60,170,130,80,680,330,270,Special,Elite,1,TRUE
+721,Volcanion,Volcanion,NA,Base,TRUE,Fire,Water,TRUE,6,TRUE,80,110,120,130,90,70,600,240,290,Special,Elite,0,FALSE
