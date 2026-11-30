@@ -3,7 +3,7 @@ library(stringr)
 library(readr)
 
 # 1. Carga y estandarización
-pokemon_raw <- read_csv("C:/Users/perez.elyanramon/Downloads/Pokemon.csv", show_col_types = FALSE)
+pokemon_raw <- read_csv("Pokemon.csv", show_col_types = FALSE)
 
 pokemon <- pokemon_raw %>%
   rename(

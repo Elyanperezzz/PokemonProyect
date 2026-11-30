@@ -1,0 +1,15 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# Shiny
+rsconnect/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
