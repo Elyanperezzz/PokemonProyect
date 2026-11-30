@@ -23,9 +23,11 @@ pokemon <- pokemon_raw %>%
   ) %>%
   mutate(
     type_2       = if_else(is.na(type_2), "None", type_2),
-    base_name    = str_extract(name, "^[A-Z][a-zA-Z0-9.'-]+"),
-    form         = str_trim(str_remove(name, fixed(base_name))),
-    form         = if_else(form == "", NA_character_, form),
+    # En el CSV la forma va pegada al nombre ("VenusaurMega Venusaur",
+    # "DeoxysAttack Forme"): se corta donde una minúscula va seguida de una
+    # mayúscula. Así "Mr. Mime", "Nidoran♀" o "Porygon-Z" no se parten.
+    base_name    = str_remove(name, "(?<=[a-z])[A-Z].*$"),
+    form         = str_extract(name, "(?<=[a-z])[A-Z].*$"),
     is_main_form = !duplicated(pokedex_id)
   )
 
