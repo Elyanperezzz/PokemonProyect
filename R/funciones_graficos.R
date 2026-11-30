@@ -1,10 +1,5 @@
-library(dplyr)
-library(tidyr)
-library(stringr)
-library(ggplot2)
-library(ggrepel)
-library(ggcorrplot)
-library(GGally)
+paquetes <- c("dplyr", "tidyr", "stringr", "readr", "ggplot2", "ggrepel", "ggcorrplot", "GGally")
+for (p in paquetes) suppressWarnings(suppressPackageStartupMessages(library(p, character.only = TRUE)))
 
 cols_stats <- c("hp", "attack", "defense", "sp_atk", "sp_def", "speed")
 nombres_stats <- c("HP", "Ataque", "Defensa", "At. Esp.", "Def. Esp.", "Velocidad")
@@ -103,12 +98,9 @@ grafico_total_generacion <- function(d) {
     tema_pokemon()
 }
 
-# text no lo usa ggplot, es el tooltip de plotly para la app
 grafico_ofensiva_aguante <- function(d) {
   ggplot(d, aes(bulk, offense)) +
-    geom_point(aes(colour = attacker_style,
-                   text = paste0(nombre_corto(d), "<br>Total: ", total)),
-               alpha = 0.6, size = 1.6) +
+    geom_point(aes(colour = attacker_style), alpha = 0.6, size = 1.6) +
     geom_smooth(method = "lm", formula = y ~ x, se = FALSE,
                 colour = "grey30", linewidth = 0.6, linetype = "dashed") +
     facet_wrap(~ form_category, nrow = 1) +

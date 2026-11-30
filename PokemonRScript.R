@@ -1,6 +1,4 @@
-library(dplyr)
-library(stringr)
-library(readr)
+for (p in c("dplyr", "stringr", "readr")) suppressWarnings(suppressPackageStartupMessages(library(p, character.only = TRUE)))
 
 # 1. Carga y estandarización
 pokemon_raw <- read_csv("Pokemon.csv", show_col_types = FALSE)

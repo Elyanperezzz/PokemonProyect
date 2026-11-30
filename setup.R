@@ -7,7 +7,8 @@ paquetes <- c(
   # Gráficos / EDA
   "ggplot2", "ggrepel", "GGally", "ggcorrplot",
   # Aplicación web
-  "shiny", "bslib", "plotly", "DT"
+  "shiny", "bslib", "plotly", "DT",
+  "rstudioapi", "scales"
 )
 
 faltan <- setdiff(paquetes, rownames(installed.packages()))

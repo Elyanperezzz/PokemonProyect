@@ -1,4 +1,7 @@
-library(readr)
+# por si no se ha abierto desde el .Rproj
+if (!file.exists("Pokemon.csv") && requireNamespace("rstudioapi", quietly = TRUE)) {
+  setwd(dirname(rstudioapi::getSourceEditorContext()$path))
+}
 source("R/funciones_graficos.R")
 
 if (!file.exists("data/processed/03_pokemon_final.rds")) source("PokemonRScript.R")
@@ -57,3 +60,5 @@ for (nombre in names(graficos)) {
 }
 
 write_csv(correlaciones, "data/processed/04_correlaciones.csv")
+
+for (g in graficos) print(g)
