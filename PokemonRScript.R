@@ -1,7 +1,29 @@
-for (p in c("dplyr", "stringr", "readr")) suppressWarnings(suppressPackageStartupMessages(library(p, character.only = TRUE)))
+library(dplyr)
+library(stringr)
+library(readr)
 
-# 1. Carga y estandarización
+# 1. Carga y estandarización de ambos datasets
 pokemon_raw <- read_csv("Pokemon.csv", show_col_types = FALSE)
+pokemon_extra_raw <- read_csv("pokemon2.csv", show_col_types = FALSE)
+
+# Limpieza previa del dataset complementario (1 fila por especie en Pokédex)
+pokemon_extra <- pokemon_extra_raw %>%
+  transmute(
+    pokedex_id      = pokedex_number,
+    classification  = classfication, # corrige el typo original del CSV
+    japanese_name,
+    abilities,
+    height_m,
+    weight_kg,
+    imc_pokemon     = if_else(!is.na(height_m) & height_m > 0,
+                              round(weight_kg / (height_m^2), 2), NA_real_),
+    capture_rate    = as.numeric(str_extract(as.character(capture_rate), "^\\d+")),
+    base_happiness,
+    base_egg_steps,
+    percentage_male,
+    across(starts_with("against_"))
+  ) %>%
+  distinct(pokedex_id, .keep_all = TRUE)
 
 pokemon <- pokemon_raw %>%
   rename(
@@ -25,9 +47,11 @@ pokemon <- pokemon_raw %>%
     base_name    = str_remove(name, "(?<=[a-z])[A-Z].*$"),
     form         = str_extract(name, "(?<=[a-z])[A-Z].*$"),
     is_main_form = !duplicated(pokedex_id)
-  )
+  ) %>%
+  # Integración con el segundo dataset por número de Pokédex
+  left_join(pokemon_extra, by = "pokedex_id")
 
-# 2. Detección de outliers (1.5 * IQR)
+# 2. Detección de outliers (1.5 * IQR) y perfil defensivo por tipos
 cols_stats <- c("hp", "attack", "defense", "sp_atk", "sp_def", "speed")
 
 es_outlier <- function(x) {
@@ -37,13 +61,29 @@ es_outlier <- function(x) {
   x < (q1 - 1.5 * iqr) | x > (q3 + 1.5 * iqr)
 }
 
+# NUEVA FUNCIÓN: Resume debilidades, resistencias e inmunidades a partir de against_*
+calcular_perfil_defensivo <- function(df) {
+  cols_against <- grep("^against_", names(df), value = TRUE)
+  mat <- as.matrix(df[cols_against])
+  
+  df %>%
+    mutate(
+      n_debilidades      = rowSums(mat > 1, na.rm = TRUE),
+      n_resistencias     = rowSums(mat < 1 & mat > 0, na.rm = TRUE),
+      n_inmunidades      = rowSums(mat == 0, na.rm = TRUE),
+      peor_multiplicador = apply(mat, 1, max, na.rm = TRUE),
+      indice_defensivo   = round(rowMeans(mat, na.rm = TRUE), 3)
+    )
+}
+
 pokemon <- pokemon %>%
   mutate(
     across(all_of(cols_stats), es_outlier, .names = "out_{.col}"),
     n_outlier_stats = rowSums(across(starts_with("out_"))),
     has_outlier = n_outlier_stats > 0
   ) %>%
-  select(-starts_with("out_"))
+  select(-starts_with("out_")) %>%
+  calcular_perfil_defensivo()
 
 tipos <- sort(unique(pokemon$type_1))
 
@@ -91,40 +131,37 @@ pokemon_final <- pokemon_final %>%
 # 5. Selección y ordenación final
 pokemon_final <- pokemon_final %>%
   select(
-    pokedex_id, name, base_name, form, form_category, is_main_form,
-    type_1, type_2, dual_type, generation, legendary,
+    pokedex_id, name, base_name, japanese_name, classification,
+    form, form_category, is_main_form,
+    type_1, type_2, dual_type, abilities, generation, legendary,
     all_of(cols_stats), total,
     offense, bulk, attacker_style, power_tier,
-    n_outlier_stats, has_outlier
+    height_m, weight_kg, imc_pokemon,
+    capture_rate, base_happiness, base_egg_steps, percentage_male,
+    n_debilidades, n_resistencias, n_inmunidades,
+    peor_multiplicador, indice_defensivo,
+    n_outlier_stats, has_outlier,
+    starts_with("against_")
   ) %>%
   arrange(pokedex_id)
 
 # 6. Verificaciones y resumen
 cat("Dimensiones:", nrow(pokemon_final), "filas x", ncol(pokemon_final), "columnas\n")
 
-stopifnot(all(colSums(is.na(select(pokemon_final, -form))) == 0))
-cat("Sin NA en ninguna columna salvo 'form' (NA = sin forma alternativa): OK\n\n")
+# Columnas con NA esperados: sin forma alternativa, sin género o sin altura/peso oficial
+cols_na_permitidos <- c("form", "height_m", "weight_kg", "imc_pokemon", "percentage_male")
+stopifnot(all(colSums(is.na(select(pokemon_final, -all_of(cols_na_permitidos)))) == 0))
+cat("Integridad de datos verificada: OK\n\n")
 
 glimpse(pokemon_final)
 
-cat("\nPokémon por categoría de forma:\n")
-print(count(pokemon_final, form_category))
-
-cat("\nPokémon por nivel de poder:\n")
-print(count(pokemon_final, power_tier))
-
-resumen_tipo <- pokemon_final %>%
+cat("\nTop 10 especies con mejor índice defensivo (menor multiplicador medio recibido):\n")
+pokemon_final %>%
   filter(is_main_form) %>%
-  group_by(type_1) %>%
-  summarise(
-    n = n(),
-    across(all_of(c(cols_stats, "total")), ~ round(mean(.x), 1), .names = "mean_{.col}"),
-    .groups = "drop"
-  ) %>%
-  arrange(desc(mean_total))
-
-cat("\nMedia de stats por tipo principal (una fila por especie):\n")
-print(resumen_tipo, n = Inf)
+  arrange(indice_defensivo, desc(bulk)) %>%
+  select(pokedex_id, name, type_1, type_2, n_debilidades, n_resistencias, n_inmunidades, indice_defensivo) %>%
+  head(10) %>%
+  print()
 
 # 7. Exportación
 dir.create("data/processed", recursive = TRUE, showWarnings = FALSE)
